@@ -166,7 +166,7 @@ flowchart TD
 
 <!-- LATEST-REPOS:START -->
 - [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches hallucinated and misattributed citations. Checks every reference exists, its details are right, and it actually supports the claim, then suggests real sources. SLAY HACKS 2026. · <sub>TypeScript</sub>
-- [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. On-device Gemini Nano veils names and IDs, the cloud does the hard thinking on placeholders, and your details are restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI · <sub>TypeScript</sub>
+- [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
 - [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
 - [**shadewalk**](https://github.com/shineyrbl-byte/shadewalk): 🌳 Shadewalk: walking directions that keep you in the shade. Real sun position + OpenStreetMap buildings and trees → the coolest route, the best time to leave, and a map of streets that need trees. Code for Change 2026. · <sub>TypeScript</sub>
 - [**kindling**](https://github.com/shineyrbl-byte/kindling): 🔥 Kindling: a shared campfire that keeps drifting friend groups close. Quiet friends' seats cool to embers, and everyone else gets nudged to toss them a no-reply-needed spark. CSC Winter Sparkathon. · <sub>TypeScript</sub>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 670 contributions · 35 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 673 contributions · 35 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
