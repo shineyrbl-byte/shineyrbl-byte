@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/delay-button">delay-button</a>: ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to set so your appliances run on the cleanest electricity (live UK grid carbon or your rooftop solar), and how much CO2 that saves. Green Shift Hacks 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. An on-device depth model (Depth Anything V2) shapes a tactile, 3D-printable relief with a Braille label, or lets you feel it right now through vibration and sound. AI OpenBuild 2026.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,8 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to set so your appliances run on the cleanest electricity (live UK grid carbon or your rooftop solar), and how much CO2 that saves. Green Shift Hacks 2026. · <sub>TypeScript</sub>
+- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. An on-device depth model (Depth Anything V2) shapes a tactile, 3D-printable relief with a Braille label, or lets you feel it right now through vibration and sound. AI OpenBuild 2026. · <sub>TypeScript</sub>
+- [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted). · <sub>TypeScript</sub>
 - [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**scamshield**](https://github.com/shineyrbl-byte/scamshield): Paste a suspicious SMS, email or link and get a plain-language scam risk score. Next Byte Hacks V5. · <sub>JavaScript</sub>
 - [**Gourd-intentions**](https://github.com/shineyrbl-byte/Gourd-intentions): 🎃 The to-do list where ignored tasks rot into pumpkins and come back as ghosts to roast you. · <sub>TypeScript</sub>
 - [**Unreachable**](https://github.com/shineyrbl-byte/Unreachable): Unreachable: four people try to book a flu shot on a website that wasn't built for them. Feel the barriers, then fix them. · <sub>TypeScript</sub>
-- [**Grandmas-phone**](https://github.com/shineyrbl-byte/Grandmas-phone): Grandma's Phone: a scam-spotting game for social good. Protect Grandma's savings without cutting her off from the people she loves. · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 697 contributions · 37 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 705 contributions · 38 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
