@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/cite-and-slay">cite-and-slay</a>: 📚💅 Cite &amp; Slay: catches hallucinated and misattributed citations. Checks every reference exists, its details are right, and it actually supports the claim, then suggests real sources. SLAY HACKS 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/glint">glint</a>: ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web). Three shots, one perfect angle, and a crowd spectrum of everyone&#x27;s aim. Reddit Game of the Day Hackathon.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web). Three shots, one perfect angle, and a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon. · <sub>TypeScript</sub>
 - [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches hallucinated and misattributed citations. Checks every reference exists, its details are right, and it actually supports the claim, then suggests real sources. SLAY HACKS 2026. · <sub>TypeScript</sub>
 - [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
 - [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**Unreachable**](https://github.com/shineyrbl-byte/Unreachable): Unreachable: four people try to book a flu shot on a website that wasn't built for them. Feel the barriers, then fix them. · <sub>TypeScript</sub>
 - [**Grandmas-phone**](https://github.com/shineyrbl-byte/Grandmas-phone): Grandma's Phone: a scam-spotting game for social good. Protect Grandma's savings without cutting her off from the people she loves. · <sub>TypeScript</sub>
 - [**Codex-Twitch**](https://github.com/shineyrbl-byte/Codex-Twitch): StormChat: Twitch chat controls the weather on your stream. OBS overlay built with OpenAI Codex. · <sub>TypeScript</sub>
-- [**dress-the-vibe**](https://github.com/shineyrbl-byte/dress-the-vibe): ✨ Dress the Vibe: tell us the vibe, and we pick the outfit, match the makeup to its colors, and put the whole look on you with YouCam AI Clothes + Makeup VTO. · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 673 contributions · 35 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 678 contributions · 36 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
