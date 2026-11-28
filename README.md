@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/glint">glint</a>: ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web). Three shots, one perfect angle, and a crowd spectrum of everyone&#x27;s aim. Reddit Game of the Day Hackathon.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/cite-and-slay">cite-and-slay</a>: 📚💅 Cite &amp; Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted).
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -166,7 +166,7 @@ flowchart TD
 
 <!-- LATEST-REPOS:START -->
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web). Three shots, one perfect angle, and a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon. · <sub>TypeScript</sub>
-- [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches hallucinated and misattributed citations. Checks every reference exists, its details are right, and it actually supports the claim, then suggests real sources. SLAY HACKS 2026. · <sub>TypeScript</sub>
+- [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted). · <sub>TypeScript</sub>
 - [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
 - [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
 - [**shadewalk**](https://github.com/shineyrbl-byte/shadewalk): 🌳 Shadewalk: walking directions that keep you in the shade. Real sun position + OpenStreetMap buildings and trees → the coolest route, the best time to leave, and a map of streets that need trees. Code for Change 2026. · <sub>TypeScript</sub>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 678 contributions · 36 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 682 contributions · 36 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
