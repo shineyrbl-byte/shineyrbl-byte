@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/cite-and-slay">cite-and-slay</a>: 📚💅 Cite &amp; Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted).
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/glint">glint</a>: ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web). Three shots, one perfect angle, and a crowd spectrum of everyone&#x27;s aim. Reddit Game of the Day Hackathon.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 682 contributions · 36 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 684 contributions · 36 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
