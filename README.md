@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/second-helping">second-helping</a>: 🍞 Second Helping: surplus food from local shops to food banks on the open agentic web. Each shop keeps its own site + agent; a coordinator asks each one (consent cards), code verifies offers against public feeds. Submitted to the Open Agentic Web Challenge 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/qday-check">qday-check</a>: 🔐 Q-Day Check: is your website ready for quantum computers? Post-quantum TLS checker + Shor&#x27;s algorithm on a gate-level simulator in the browser.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**qday-check**](https://github.com/shineyrbl-byte/qday-check): 🔐 Q-Day Check: is your website ready for quantum computers? Post-quantum TLS checker + Shor's algorithm on a gate-level simulator in the browser. · <sub>TypeScript</sub>
 - [**second-helping**](https://github.com/shineyrbl-byte/second-helping): 🍞 Second Helping: surplus food from local shops to food banks on the open agentic web. Each shop keeps its own site + agent; a coordinator asks each one (consent cards), code verifies offers against public feeds. Submitted to the Open Agentic Web Challenge 2026. · <sub>JavaScript</sub>
 - [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI thresholds), on-device and offline. Submitted to GenHacks 2026, Healthcare track. · <sub>TypeScript</sub>
 - [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
 - [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
 - [**shadewalk**](https://github.com/shineyrbl-byte/shadewalk): 🌳 Shadewalk: walking directions that keep you in the shade. Real sun position + OpenStreetMap buildings and trees → the coolest route, the best time to leave, and a map of streets that need trees. Code for Change 2026. · <sub>TypeScript</sub>
-- [**kindling**](https://github.com/shineyrbl-byte/kindling): 🔥 Kindling: a shared campfire that keeps drifting friend groups close. Quiet friends' seats cool to embers, and everyone else gets nudged to toss them a no-reply-needed spark. CSC Winter Sparkathon. · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 818 contributions · 44 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 819 contributions · 44 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
