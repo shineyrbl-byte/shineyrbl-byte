@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/tidal">tidal</a>: 🌊 Tidal: count a child&#x27;s breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI fast-breathing thresholds), on-device and offline. GenHacks 2026, Healthcare.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/second-helping">second-helping</a>: 🍞 Second Helping: surplus food on the open agentic web. Cafés keep their own sites and share &#x27;what&#x27;s left tonight&#x27; + &#x27;reserve it&#x27;; a charity&#x27;s agent asks each shop (consent cards), plans pickups and reserves. Runs in the browser on the visitor&#x27;s key. Open Agentic Web Challenge.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**second-helping**](https://github.com/shineyrbl-byte/second-helping): 🍞 Second Helping: surplus food on the open agentic web. Cafés keep their own sites and share 'what's left tonight' + 'reserve it'; a charity's agent asks each shop (consent cards), plans pickups and reserves. Runs in the browser on the visitor's key. Open Agentic Web Challenge. · <sub>JavaScript</sub>
 - [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI fast-breathing thresholds), on-device and offline. GenHacks 2026, Healthcare. · <sub>TypeScript</sub>
 - [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
 - [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
 - [**shadewalk**](https://github.com/shineyrbl-byte/shadewalk): 🌳 Shadewalk: walking directions that keep you in the shade. Real sun position + OpenStreetMap buildings and trees → the coolest route, the best time to leave, and a map of streets that need trees. Code for Change 2026. · <sub>TypeScript</sub>
 - [**kindling**](https://github.com/shineyrbl-byte/kindling): 🔥 Kindling: a shared campfire that keeps drifting friend groups close. Quiet friends' seats cool to embers, and everyone else gets nudged to toss them a no-reply-needed spark. CSC Winter Sparkathon. · <sub>TypeScript</sub>
-- [**ml-breast-tumor-classification**](https://github.com/shineyrbl-byte/ml-breast-tumor-classification): BITS F464 Machine Learning Project - Breast tumor classification with classical ML: model comparison, PCA and feature selection (UCI WDBC) · <sub>Jupyter Notebook</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 816 contributions · 44 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 817 contributions · 44 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
