@@ -166,7 +166,7 @@ flowchart TD
 
 <!-- LATEST-REPOS:START -->
 - [**second-helping**](https://github.com/shineyrbl-byte/second-helping): 🍞 Second Helping: surplus food on the open agentic web. Cafés keep their own sites and share 'what's left tonight' + 'reserve it'; a charity's agent asks each shop (consent cards), plans pickups and reserves. Runs in the browser on the visitor's key. Open Agentic Web Challenge. · <sub>JavaScript</sub>
-- [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI fast-breathing thresholds), on-device and offline. GenHacks 2026, Healthcare. · <sub>TypeScript</sub>
+- [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI thresholds), on-device and offline. Submitted to GenHacks 2026, Healthcare track. · <sub>TypeScript</sub>
 - [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
 - [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
 - [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
@@ -187,12 +187,12 @@ flowchart TD
 ### `git log --recent`
 
 <!-- RECENT-ACTIVITY:START -->
+- 💪 Opened 1 PR ([#123](https://github.com/cognizant-ai-labs/agentic-web/pull/123)) in [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web) · <sub>Nov 29</sub>
 - 🔨 Pushed to [hearsay](https://github.com/shineyrbl-byte/hearsay) · <sub>Nov 29</sub>
 - 🔨 Pushed to [pulsekeeper](https://github.com/shineyrbl-byte/pulsekeeper) · <sub>Nov 29</sub>
 - 🔨 Pushed to [feelable](https://github.com/shineyrbl-byte/feelable) · <sub>Nov 28</sub>
 - 🔨 Pushed to [delay-button](https://github.com/shineyrbl-byte/delay-button) · <sub>Nov 28</sub>
 - 🔨 Pushed to [glint](https://github.com/shineyrbl-byte/glint) · <sub>Nov 28</sub>
-- 🔨 Pushed to [cite-and-slay](https://github.com/shineyrbl-byte/cite-and-slay) · <sub>Nov 28</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### `experience --list`
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 817 contributions · 44 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 818 contributions · 44 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
