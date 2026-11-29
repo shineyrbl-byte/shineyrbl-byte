@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hearsay">hearsay</a>: 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent that turns discovery transcripts into a grounded evidence board, while the founder keeps every decision. AI Agents for Founders Challenge (HETIC 2026).
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/firebreak">firebreak</a>: 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Identify vapes, singing cards, earbuds and other battery-hiding items (search, on-device photo AI or tell-tale questions), get fire risk + prep steps, and the nearest drop-off. Arbiter Hacks V1, Rethinking Waste.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,8 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent that turns discovery transcripts into a grounded evidence board, while the founder keeps every decision. AI Agents for Founders Challenge (HETIC 2026). · <sub>TypeScript</sub>
+- [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Identify vapes, singing cards, earbuds and other battery-hiding items (search, on-device photo AI or tell-tale questions), get fire risk + prep steps, and the nearest drop-off. Arbiter Hacks V1, Rethinking Waste. · <sub>TypeScript</sub>
+- [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
 - [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**kindling**](https://github.com/shineyrbl-byte/kindling): 🔥 Kindling: a shared campfire that keeps drifting friend groups close. Quiet friends' seats cool to embers, and everyone else gets nudged to toss them a no-reply-needed spark. CSC Winter Sparkathon. · <sub>TypeScript</sub>
 - [**ml-breast-tumor-classification**](https://github.com/shineyrbl-byte/ml-breast-tumor-classification): BITS F464 Machine Learning Project - Breast tumor classification with classical ML: model comparison, PCA and feature selection (UCI WDBC) · <sub>Jupyter Notebook</sub>
 - [**dont-mix**](https://github.com/shineyrbl-byte/dont-mix): Don't Mix: check cleaning products before you mix or store them together. Rule-based, offline, private. SafeSpace Hacks 2026. · <sub>JavaScript</sub>
-- [**windowwise**](https://github.com/shineyrbl-byte/windowwise): Know when to open your windows: an hour-by-hour plan that cools your room for free and keeps polluted air out. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 779 contributions · 42 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 789 contributions · 43 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
