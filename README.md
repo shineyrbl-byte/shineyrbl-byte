@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/pulsekeeper">pulsekeeper</a>: 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. 1 kHz pulse-driven control loop, /dev/pump resource manager, kill-the-driver fault isolation and adaptive partitioning. QNX Global Hackathon 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/nightshift">nightshift</a>: 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence (metrics, CloudTrail, logs) and writes a root-cause report. Portfolio project, in progress.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. 1 kHz pulse-driven control loop, /dev/pump resource manager, kill-the-driver fault isolation and adaptive partitioning. QNX Global Hackathon 2026. · <sub>C</sub>
+- [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence (metrics, CloudTrail, logs) and writes a root-cause report. Portfolio project, in progress. · <sub>Python</sub>
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 743 contributions · 40 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 748 contributions · 40 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
