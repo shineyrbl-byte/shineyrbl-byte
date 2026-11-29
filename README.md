@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/firebreak">firebreak</a>: 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Identify vapes, singing cards, earbuds and other battery-hiding items (search, on-device photo AI or tell-tale questions), get fire risk + prep steps, and the nearest drop-off. Arbiter Hacks V1, Rethinking Waste.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/tidal">tidal</a>: 🌊 Tidal: count a child&#x27;s breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI fast-breathing thresholds), on-device and offline. GenHacks 2026, Healthcare.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,8 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Identify vapes, singing cards, earbuds and other battery-hiding items (search, on-device photo AI or tell-tale questions), get fire risk + prep steps, and the nearest drop-off. Arbiter Hacks V1, Rethinking Waste. · <sub>TypeScript</sub>
+- [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI fast-breathing thresholds), on-device and offline. GenHacks 2026, Healthcare. · <sub>TypeScript</sub>
+- [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
 - [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
 - [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**shadewalk**](https://github.com/shineyrbl-byte/shadewalk): 🌳 Shadewalk: walking directions that keep you in the shade. Real sun position + OpenStreetMap buildings and trees → the coolest route, the best time to leave, and a map of streets that need trees. Code for Change 2026. · <sub>TypeScript</sub>
 - [**kindling**](https://github.com/shineyrbl-byte/kindling): 🔥 Kindling: a shared campfire that keeps drifting friend groups close. Quiet friends' seats cool to embers, and everyone else gets nudged to toss them a no-reply-needed spark. CSC Winter Sparkathon. · <sub>TypeScript</sub>
 - [**ml-breast-tumor-classification**](https://github.com/shineyrbl-byte/ml-breast-tumor-classification): BITS F464 Machine Learning Project - Breast tumor classification with classical ML: model comparison, PCA and feature selection (UCI WDBC) · <sub>Jupyter Notebook</sub>
-- [**dont-mix**](https://github.com/shineyrbl-byte/dont-mix): Don't Mix: check cleaning products before you mix or store them together. Rule-based, offline, private. SafeSpace Hacks 2026. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 802 contributions · 43 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 807 contributions · 44 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
