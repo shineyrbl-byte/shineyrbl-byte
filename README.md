@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/preflight">preflight</a>: ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted).
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hearsay">hearsay</a>: 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent that turns discovery transcripts into a grounded evidence board, while the founder keeps every decision. AI Agents for Founders Challenge (HETIC 2026).
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent that turns discovery transcripts into a grounded evidence board, while the founder keeps every decision. AI Agents for Founders Challenge (HETIC 2026). · <sub>TypeScript</sub>
 - [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**ml-breast-tumor-classification**](https://github.com/shineyrbl-byte/ml-breast-tumor-classification): BITS F464 Machine Learning Project - Breast tumor classification with classical ML: model comparison, PCA and feature selection (UCI WDBC) · <sub>Jupyter Notebook</sub>
 - [**dont-mix**](https://github.com/shineyrbl-byte/dont-mix): Don't Mix: check cleaning products before you mix or store them together. Rule-based, offline, private. SafeSpace Hacks 2026. · <sub>JavaScript</sub>
 - [**windowwise**](https://github.com/shineyrbl-byte/windowwise): Know when to open your windows: an hour-by-hour plan that cools your room for free and keeps polluted air out. · <sub>JavaScript</sub>
-- [**natt**](https://github.com/shineyrbl-byte/natt): Natt ⚡ Lightning tontines (rotating savings groups) for West Africa, with a Nostr ledger and an AI helper. Dakar Bitcoin Hack 2026. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -191,8 +191,8 @@ flowchart TD
 - 🔨 Pushed to [cite-and-slay](https://github.com/shineyrbl-byte/cite-and-slay) · <sub>Nov 28</sub>
 - 🔨 Pushed to [veil](https://github.com/shineyrbl-byte/veil) · <sub>Nov 28</sub>
 - 🔨 Pushed to [infinite-ugly-sweater](https://github.com/shineyrbl-byte/infinite-ugly-sweater) · <sub>Nov 28</sub>
+- 🔨 Pushed to [ml-breast-tumor-classification](https://github.com/shineyrbl-byte/ml-breast-tumor-classification) · <sub>Nov 27</sub>
 - 🔨 Pushed to [rsa-security-project](https://github.com/shineyrbl-byte/rsa-security-project) · <sub>Nov 27</sub>
-- 🔨 Pushed to [CS-F407-AI-Lab](https://github.com/shineyrbl-byte/CS-F407-AI-Lab) · <sub>Nov 26</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### `experience --list`
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 759 contributions · 41 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 764 contributions · 42 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
