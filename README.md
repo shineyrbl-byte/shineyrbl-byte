@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/nightshift">nightshift</a>: 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence (metrics, CloudTrail, logs) and writes a root-cause report. Portfolio project, in progress.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/preflight">preflight</a>: ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste a Devpost hackathon: it extracts the fine print (eligibility traps, deadline in your time zone, repo/licence/video rules) with cited sources, then checks your repo and video live.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,8 +165,9 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste a Devpost hackathon: it extracts the fine print (eligibility traps, deadline in your time zone, repo/licence/video rules) with cited sources, then checks your repo and video live.
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
-- [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence (metrics, CloudTrail, logs) and writes a root-cause report. Portfolio project, in progress. · <sub>Python</sub>
+- [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**dont-mix**](https://github.com/shineyrbl-byte/dont-mix): Don't Mix: check cleaning products before you mix or store them together. Rule-based, offline, private. SafeSpace Hacks 2026. · <sub>JavaScript</sub>
 - [**windowwise**](https://github.com/shineyrbl-byte/windowwise): Know when to open your windows: an hour-by-hour plan that cools your room for free and keeps polluted air out. · <sub>JavaScript</sub>
 - [**natt**](https://github.com/shineyrbl-byte/natt): Natt ⚡ Lightning tontines (rotating savings groups) for West Africa, with a Nostr ledger and an AI helper. Dakar Bitcoin Hack 2026. · <sub>JavaScript</sub>
-- [**scamshield**](https://github.com/shineyrbl-byte/scamshield): Paste a suspicious SMS, email or link and get a plain-language scam risk score. Next Byte Hacks V5. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 748 contributions · 40 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 751 contributions · 41 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
