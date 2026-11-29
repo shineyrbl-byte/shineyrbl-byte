@@ -187,12 +187,12 @@ flowchart TD
 ### `git log --recent`
 
 <!-- RECENT-ACTIVITY:START -->
+- 🔨 Pushed to [hearsay](https://github.com/shineyrbl-byte/hearsay) · <sub>Nov 29</sub>
 - 🔨 Pushed to [pulsekeeper](https://github.com/shineyrbl-byte/pulsekeeper) · <sub>Nov 29</sub>
 - 🔨 Pushed to [feelable](https://github.com/shineyrbl-byte/feelable) · <sub>Nov 28</sub>
 - 🔨 Pushed to [delay-button](https://github.com/shineyrbl-byte/delay-button) · <sub>Nov 28</sub>
 - 🔨 Pushed to [glint](https://github.com/shineyrbl-byte/glint) · <sub>Nov 28</sub>
 - 🔨 Pushed to [cite-and-slay](https://github.com/shineyrbl-byte/cite-and-slay) · <sub>Nov 28</sub>
-- 🔨 Pushed to [veil](https://github.com/shineyrbl-byte/veil) · <sub>Nov 28</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### `experience --list`
