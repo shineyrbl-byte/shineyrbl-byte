@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. An on-device depth model (Depth Anything V2) shapes a tactile, 3D-printable relief with a Braille label, or lets you feel it right now through vibration and sound. AI OpenBuild 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted).
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. An on-device depth model (Depth Anything V2) shapes a tactile, 3D-printable relief with a Braille label, or lets you feel it right now through vibration and sound. AI OpenBuild 2026. · <sub>TypeScript</sub>
+- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted). · <sub>TypeScript</sub>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 721 contributions · 38 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 722 contributions · 38 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
