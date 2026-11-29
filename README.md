@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/preflight">preflight</a>: ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste a Devpost hackathon: it extracts the fine print (eligibility traps, deadline in your time zone, repo/licence/video rules) with cited sources, then checks your repo and video live.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/preflight">preflight</a>: ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted).
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste a Devpost hackathon: it extracts the fine print (eligibility traps, deadline in your time zone, repo/licence/video rules) with cited sources, then checks your repo and video live. · <sub>TypeScript</sub>
+- [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
@@ -217,7 +217,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 November 2026 so far:</b> 755 contributions · 41 repos · 90 PRs merged</p>
+<p align="center"><b>📅 November 2026 so far:</b> 759 contributions · 41 repos · 90 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
