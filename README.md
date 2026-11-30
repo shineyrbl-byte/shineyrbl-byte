@@ -188,11 +188,11 @@ flowchart TD
 
 <!-- RECENT-ACTIVITY:START -->
 - 💪 Opened 1 PR ([#123](https://github.com/cognizant-ai-labs/agentic-web/pull/123)) in [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web) · <sub>Nov 29</sub>
+- 🔨 Pushed to [firebreak](https://github.com/shineyrbl-byte/firebreak) · <sub>Nov 29</sub>
 - 🔨 Pushed to [hearsay](https://github.com/shineyrbl-byte/hearsay) · <sub>Nov 29</sub>
 - 🔨 Pushed to [pulsekeeper](https://github.com/shineyrbl-byte/pulsekeeper) · <sub>Nov 29</sub>
 - 🔨 Pushed to [feelable](https://github.com/shineyrbl-byte/feelable) · <sub>Nov 28</sub>
 - 🔨 Pushed to [delay-button](https://github.com/shineyrbl-byte/delay-button) · <sub>Nov 28</sub>
-- 🔨 Pushed to [glint](https://github.com/shineyrbl-byte/glint) · <sub>Nov 28</sub>
 <!-- RECENT-ACTIVITY:END -->
 
 ### `experience --list`
