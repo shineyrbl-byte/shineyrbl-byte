@@ -233,14 +233,6 @@ flowchart TD
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/profile/streak.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/profile/streak-light.svg"/>
-    <img src="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/profile/streak.svg" alt="GitHub contribution streak"/>
-  </picture>
-</p>
-
 <details>
 <summary><b>More graphs</b>: 30-day trend and 3D contribution calendar</summary>
 
