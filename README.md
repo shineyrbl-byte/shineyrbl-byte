@@ -184,17 +184,6 @@ flowchart TD
 
 </details>
 
-### `git log --recent`
-
-<!-- RECENT-ACTIVITY:START -->
-- 🎉 Merged 1 PR ([#123](https://github.com/cognizant-ai-labs/agentic-web/pull/123)) in [cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web) · <sub>Nov 30</sub>
-- 🔨 Pushed to [qday-check](https://github.com/shineyrbl-byte/qday-check) · <sub>Nov 30</sub>
-- 🔨 Pushed to [second-helping](https://github.com/shineyrbl-byte/second-helping) · <sub>Nov 29</sub>
-- 🔨 Pushed to [tidal](https://github.com/shineyrbl-byte/tidal) · <sub>Nov 29</sub>
-- 🔨 Pushed to [firebreak](https://github.com/shineyrbl-byte/firebreak) · <sub>Nov 29</sub>
-- 🔨 Pushed to [hearsay](https://github.com/shineyrbl-byte/hearsay) · <sub>Nov 29</sub>
-<!-- RECENT-ACTIVITY:END -->
-
 ### `experience --list`
 
 <details>
@@ -208,11 +197,6 @@ flowchart TD
   Worked with Pandas, NumPy, Matplotlib, and Seaborn for data cleaning, exploratory analysis, and visualisation.
 
 </details>
-
-### `cat ~/writing`
-
-- 📄 [**Seed, Don't Spread**](https://github.com/shineyrbl-byte/seed-and-spread/blob/main/paper/writeup.md): what a small on-device model needs to see of a repository. Gemma 4 paper track on Kaggle.
-- 🩹 [**Scar Tissue: turning postmortems into warnings**](https://github.com/shineyrbl-byte/scar-tissue/blob/main/docs/DEVPOST.md): the Codegeist 2026 project write-up.
 
 ### `github-stats`
 
