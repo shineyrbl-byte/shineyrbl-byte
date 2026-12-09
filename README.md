@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/gemma4-seed-map-agent">gemma4-seed-map-agent</a>: Gemma 4 E4B SWE agent with an issue-seeded repo-map skill (Kaggle Gemma 4 Developer Agent)
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/quantum-compiler">quantum-compiler</a>: Distributed quantum compiler: splits Qiskit circuits across linked QPUs using teleportation, gate packing, entanglement swapping, and gate &amp; wire cutting, with a resource-aware scheduler and an LLM partition proposer checked by a validator. Verified on Qiskit Aer and real IBM hardware. QFF 2026 · Split the Circuit.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 5 contributions · 2 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 5 contributions · 3 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
