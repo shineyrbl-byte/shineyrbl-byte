@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/quantum-compiler">quantum-compiler</a>: Distributed quantum compiler: splits Qiskit circuits across linked QPUs using teleportation, gate packing, entanglement swapping, and gate &amp; wire cutting, with a resource-aware scheduler and an LLM partition proposer checked by a validator. Verified on Qiskit Aer and real IBM hardware. QFF 2026 · Split the Circuit.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/talent-market-scout">talent-market-scout</a>
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
 - [**gemma4-seed-map-agent**](https://github.com/shineyrbl-byte/gemma4-seed-map-agent): Gemma 4 E4B SWE agent with an issue-seeded repo-map skill (Kaggle Gemma 4 Developer Agent) · <sub>Python</sub>
 - [**qday-check**](https://github.com/shineyrbl-byte/qday-check): 🔐 Q-Day Check: is your website ready for quantum computers? Post-quantum TLS checker + Shor's algorithm on a gate-level simulator in the browser. · <sub>TypeScript</sub>
 - [**second-helping**](https://github.com/shineyrbl-byte/second-helping): 🍞 Second Helping: surplus food from local shops to food banks on the open agentic web. Each shop keeps its own site + agent; a coordinator asks each one (consent cards), code verifies offers against public feeds. Submitted to the Open Agentic Web Challenge 2026. · <sub>JavaScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted). · <sub>TypeScript</sub>
 - [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
-- [**infinite-ugly-sweater**](https://github.com/shineyrbl-byte/infinite-ugly-sweater): ♾️🧶 The Infinite Ugly Sweater: a sweater with me on it, wearing the sweater, wearing the sweater. Made with Nano Banana Pro in Photoshop. Deck the Pixels 2026 (submitted). · <sub>Python</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 5 contributions · 3 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 6 contributions · 3 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
