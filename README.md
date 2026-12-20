@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/talent-market-scout">talent-market-scout</a>
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/sealed-santa">sealed-santa</a>: Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,8 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>HTML</sub>
+- [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
 - [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
 - [**gemma4-seed-map-agent**](https://github.com/shineyrbl-byte/gemma4-seed-map-agent): Gemma 4 E4B SWE agent with an issue-seeded repo-map skill (Kaggle Gemma 4 Developer Agent) · <sub>Python</sub>
 - [**qday-check**](https://github.com/shineyrbl-byte/qday-check): 🔐 Q-Day Check: is your website ready for quantum computers? Post-quantum TLS checker + Shor's algorithm on a gate-level simulator in the browser. · <sub>TypeScript</sub>
@@ -178,8 +180,6 @@ flowchart TD
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 - [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
-- [**cite-and-slay**](https://github.com/shineyrbl-byte/cite-and-slay): 📚💅 Cite & Slay: catches fake and misattributed citations. Checks every reference exists, its details are right, and it actually backs the claim, then suggests real sources. SLAY HACKS 2026 (submitted). · <sub>TypeScript</sub>
-- [**veil**](https://github.com/shineyrbl-byte/veil): 🎭 Veil: ask the cloud without telling it who you are. Gemini Nano veils names and IDs on device, Gemini answers on placeholders in the cloud, details restored locally. Firebase AI Logic hybrid inference. #BuildHybridAI 2026 (submitted) · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 21 contributions · 4 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 30 contributions · 6 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
