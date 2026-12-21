@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/Cricket-3D">Cricket-3D</a>: A playable 3D cricket batting game built with Three.js.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted).
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 41 contributions · 6 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 42 contributions · 7 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
