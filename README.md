@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted).
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/Grandmas-phone">Grandmas-phone</a>: Grandma&#x27;s Phone: a scam-spotting game for social good. Protect Grandma&#x27;s savings without cutting her off from the people she loves.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>HTML</sub>
+- [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
 - [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
 - [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
 - [**gemma4-seed-map-agent**](https://github.com/shineyrbl-byte/gemma4-seed-map-agent): Gemma 4 E4B SWE agent with an issue-seeded repo-map skill (Kaggle Gemma 4 Developer Agent) · <sub>Python</sub>
