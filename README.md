@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/sealed-santa">sealed-santa</a>: Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/Cricket-3D">Cricket-3D</a>: A playable 3D cricket batting game built with Three.js.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 39 contributions · 6 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 40 contributions · 6 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
