@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/Grandmas-phone">Grandmas-phone</a>: Grandma&#x27;s Phone: a scam-spotting game for social good. Protect Grandma&#x27;s savings without cutting her off from the people she loves.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the README says it, the code has to prove it. An AI auditor checks every claim against the source, with verified file:line receipts. LARPATHON 2026.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the README says it, the code has to prove it. An AI auditor checks every claim against the source, with verified file:line receipts. LARPATHON 2026. · <sub>TypeScript</sub>
 - [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
 - [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
 - [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
-- [**glint**](https://github.com/shineyrbl-byte/glint): ✨ Glint: one beam of light a day. A daily mirror-and-crystal puzzle for Reddit (Devvit Web) with a crowd spectrum of everyone's aim. Reddit Game of the Day Hackathon 2026 (submitted). · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 58 contributions · 8 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 66 contributions · 9 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
