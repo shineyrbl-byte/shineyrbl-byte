@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the README says it, the code has to prove it. An AI auditor checks every claim against the source, with verified file:line receipts. LARPATHON 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than &#x27;I don&#x27;t know&#x27;. LARPATHON 2026.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,7 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the README says it, the code has to prove it. An AI auditor checks every claim against the source, with verified file:line receipts. LARPATHON 2026. · <sub>TypeScript</sub>
+- [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than 'I don't know'. LARPATHON 2026. · <sub>TypeScript</sub>
 - [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
 - [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
 - [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 70 contributions · 9 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 74 contributions · 9 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
