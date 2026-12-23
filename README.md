@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026- Hackathon Winner.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than &#x27;I don&#x27;t know&#x27;. LARPATHON 2026.
 </p>
 <!-- NOW-BUILDING:END -->
 
