@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than &#x27;I don&#x27;t know&#x27;. LARPATHON 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/feelable">feelable</a>: 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026- Hackathon Winner.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -178,7 +178,7 @@ flowchart TD
 - [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
-- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026 (submitted). · <sub>TypeScript</sub>
+- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026- Hackathon Winner. · <sub>TypeScript</sub>
 - [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 74 contributions · 9 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 75 contributions · 9 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
