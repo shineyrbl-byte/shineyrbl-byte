@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/receipts">receipts</a>: 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than &#x27;I don&#x27;t know&#x27;. LARPATHON 2026.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**mol-bhav**](https://github.com/shineyrbl-byte/mol-bhav): A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet. · <sub>JavaScript</sub>
 - [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than 'I don't know'. LARPATHON 2026. · <sub>TypeScript</sub>
 - [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
 - [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
 - [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
 - [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026- Hackathon Winner. · <sub>TypeScript</sub>
-- [**delay-button**](https://github.com/shineyrbl-byte/delay-button): ⏱️ Delay Button: your dishwasher already has a climate feature, the Delay button. Tells you exactly what delay to press so appliances run on the cleanest electricity (live GB grid carbon or rooftop solar). Green Shift Hacks 2026 (submitted). · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 79 contributions · 9 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 90 contributions · 10 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
