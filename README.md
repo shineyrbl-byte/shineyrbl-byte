@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/akhada">akhada</a>: Wrestle with your push-ups. Your nose is the punch.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mohalla-masti">mohalla-masti</a>: Four tiny browser games from one very nosy building
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**kitaab-express**](https://github.com/shineyrbl-byte/kitaab-express): Read pages, move a train from New Delhi to Kanyakumari, and remember what you read.
-- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch.
-- [**ungli-taal**](https://github.com/shineyrbl-byte/ungli-taal): Learn four real tabla rhythms with your fingers.
+- [**hostel-warden**](https://github.com/shineyrbl-byte/hostel-warden): Past curfew. Tiptoe, and freeze when he wakes. · <sub>JavaScript</sub>
+- [**late-again**](https://github.com/shineyrbl-byte/late-again): Invent excuses. Your boss remembers them all. · <sub>JavaScript</sub>
+- [**rishta-aunty**](https://github.com/shineyrbl-byte/rishta-aunty): Yes or no? Every answer costs you something. · <sub>JavaScript</sub>
+- [**kaun-khaya**](https://github.com/shineyrbl-byte/kaun-khaya): The last gulab jamun is gone. Question the family and find the thief. · <sub>JavaScript</sub>
+- [**phir-kya-hua**](https://github.com/shineyrbl-byte/phir-kya-hua): Every relative is a plant. Call them before it wilts, and keep their stories. · <sub>HTML</sub>
+- [**kal-karunga**](https://github.com/shineyrbl-byte/kal-karunga): A monster eats your excuses. Five minutes of work makes him shrink. · <sub>JavaScript</sub>
+- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch. · <sub>JavaScript</sub>
+- [**kitaab-express**](https://github.com/shineyrbl-byte/kitaab-express): Read pages, move a train from New Delhi to Kanyakumari, and remember what you read. · <sub>JavaScript</sub>
+- [**ungli-taal**](https://github.com/shineyrbl-byte/ungli-taal): Learn four real tabla rhythms with your fingers. · <sub>JavaScript</sub>
 - [**mohalla-masti**](https://github.com/shineyrbl-byte/mohalla-masti): Four tiny browser games from one very nosy building · <sub>JavaScript</sub>
 - [**mol-bhav**](https://github.com/shineyrbl-byte/mol-bhav): A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet. · <sub>JavaScript</sub>
 - [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than 'I don't know'. LARPATHON 2026. · <sub>TypeScript</sub>
 - [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
 - [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
 - [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
-- [**gemma4-seed-map-agent**](https://github.com/shineyrbl-byte/gemma4-seed-map-agent): Gemma 4 E4B SWE agent with an issue-seeded repo-map skill (Kaggle Gemma 4 Developer Agent) · <sub>Python</sub>
-- [**qday-check**](https://github.com/shineyrbl-byte/qday-check): 🔐 Q-Day Check: is your website ready for quantum computers? Post-quantum TLS checker + Shor's algorithm on a gate-level simulator in the browser. · <sub>TypeScript</sub>
-- [**second-helping**](https://github.com/shineyrbl-byte/second-helping): 🍞 Second Helping: surplus food from local shops to food banks on the open agentic web. Each shop keeps its own site + agent; a coordinator asks each one (consent cards), code verifies offers against public feeds. Submitted to the Open Agentic Web Challenge 2026. · <sub>JavaScript</sub>
-- [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI thresholds), on-device and offline. Submitted to GenHacks 2026, Healthcare track. · <sub>TypeScript</sub>
-- [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
-- [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 117 contributions · 14 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 130 contributions · 20 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
