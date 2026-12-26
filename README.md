@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/chess-engine-duel">chess-engine-duel</a>: Five chess engines with five bad personalities. Watch them fight, or sit down yourself.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/bandar-swing">bandar-swing</a>: A monkey, a street full of electric poles, and one very long arm.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,7 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**bandar-swing**](https://github.com/shineyrbl-byte/bandar-swing): A monkey, a street full of electric poles, and one very long arm.
 - [**chess-engine-duel**](https://github.com/shineyrbl-byte/chess-engine-duel): Five chess engines with five bad personalities. Watch them fight, or sit down yourself. · <sub>HTML</sub>
 - [**zombie-mohalla**](https://github.com/shineyrbl-byte/zombie-mohalla): A message with a rose on it is spreading through the colony. Stop it before breakfast. · <sub>HTML</sub>
 - [**dj-baraat**](https://github.com/shineyrbl-byte/dj-baraat): A loop machine for a wedding procession. Keep the uncles dancing. · <sub>HTML</sub>
@@ -179,7 +180,6 @@ flowchart TD
 - [**parking-jam**](https://github.com/shineyrbl-byte/parking-jam): The lane is full of cars and everybody has gone for chai. Get the auto out. · <sub>JavaScript</sub>
 - [**cheenti-colony**](https://github.com/shineyrbl-byte/cheenti-colony): Two hundred ants, one nest and no map. Lead them to the sugar with drops and chalk. · <sub>HTML</sub>
 - [**rummy-raat**](https://github.com/shineyrbl-byte/rummy-raat): Thirteen-card rummy with Nani and Mama ji. The stakes are cashew nuts, and the cashews are pretend. · <sub>HTML</sub>
-- [**tabla-hero**](https://github.com/shineyrbl-byte/tabla-hero): A concert in four lanes. Hit the bols in time, or the crowd goes home. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 285 contributions · 94 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 287 contributions · 95 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
