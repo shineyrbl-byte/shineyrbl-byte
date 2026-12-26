@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/raja-mantri">raja-mantri</a>: The chit game from childhood, on everyone’s own phone.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/antakshari-atka">antakshari-atka</a>: Antakshari with a ticking bomb. One phone, two to ten people.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**udd-gaya**](https://github.com/shineyrbl-byte/udd-gaya): A pigeon is flying off with your chips. Take them back before it goes. Pretend chips only. · <sub>HTML</sub>
+- [**jhandi-munda**](https://github.com/shineyrbl-byte/jhandi-munda): The six-dice game from the mela, with pretend chips. · <sub>HTML</sub>
+- [**andar-bahar**](https://github.com/shineyrbl-byte/andar-bahar): One card in the middle. Will its twin land inside or outside? Pretend chips only. · <sub>HTML</sub>
+- [**teen-patti**](https://github.com/shineyrbl-byte/teen-patti): Three cards against three relatives, with pretend chips. · <sub>JavaScript</sub>
+- [**lift-band-hai**](https://github.com/shineyrbl-byte/lift-band-hai): An escape puzzle in a stuck lift with four neighbours. · <sub>HTML</sub>
+- [**chai-tapri**](https://github.com/shineyrbl-byte/chai-tapri): Run a tea stall in the rain. Remember the order and pour without spilling. · <sub>HTML</sub>
+- [**shaadi-buffet**](https://github.com/shineyrbl-byte/shaadi-buffet): Balance your plate, find the paneer, and get past the relatives. · <sub>HTML</sub>
+- [**monkey-chor**](https://github.com/shineyrbl-byte/monkey-chor): You are the temple monkey. Steal chappals while the guard looks away. · <sub>HTML</sub>
+- [**gully-cricket**](https://github.com/shineyrbl-byte/gully-cricket): One-tap batting in a narrow lane, with house rules. · <sub>HTML</sub>
+- [**ludo-badla**](https://github.com/shineyrbl-byte/ludo-badla): Ludo with revenge cards. Get cut, get even. · <sub>HTML</sub>
+- [**carrom-board**](https://github.com/shineyrbl-byte/carrom-board): A proper carrom board: flick, pot, and cover the queen. · <sub>HTML</sub>
+- [**filmy-charades**](https://github.com/shineyrbl-byte/filmy-charades): Hold the phone to your forehead while your friends act out the film. · <sub>HTML</sub>
+- [**chidiya-ud**](https://github.com/shineyrbl-byte/chidiya-ud): The childhood finger game on one phone: lift your finger only if it flies. · <sub>HTML</sub>
 - [**raja-mantri**](https://github.com/shineyrbl-byte/raja-mantri): The chit game from childhood, on everyone’s own phone. · <sub>HTML</sub>
 - [**light-gayi**](https://github.com/shineyrbl-byte/light-gayi): The power is out. Find five candles with one torch, before whatever is in the house finds you. · <sub>HTML</sub>
-- [**local-train**](https://github.com/shineyrbl-byte/local-train): Squeeze through a packed Mumbai local to the right door before your station. · <sub>HTML</sub>
-- [**jugaad**](https://github.com/shineyrbl-byte/jugaad): Eight physics puzzles: get the ball into the bucket with a plank, a clothes line, a fan and a goat. · <sub>HTML</sub>
-- [**antakshari-atka**](https://github.com/shineyrbl-byte/antakshari-atka): Antakshari with a ticking bomb. One phone, two to ten people. · <sub>HTML</sub>
-- [**dabba-pack**](https://github.com/shineyrbl-byte/dabba-pack): A tiffin packing puzzle against the clock. Keep the dal away from the roti. · <sub>HTML</sub>
-- [**gilli-danda**](https://github.com/shineyrbl-byte/gilli-danda): The old street game with one button: flick the gilli up, then hit it as far as you can. · <sub>HTML</sub>
-- [**auto-meter**](https://github.com/shineyrbl-byte/auto-meter): Drive an auto through traffic, cows and potholes before your passenger gives up on you. · <sub>HTML</sub>
-- [**patang**](https://github.com/shineyrbl-byte/patang): A kite fighting game from the rooftop: hold to pull your string, saw through the others, and do not pull so hard that yours snaps. · <sub>HTML</sub>
-- [**patta-poker**](https://github.com/shineyrbl-byte/patta-poker): Texas Hold'em on a suitcase in sleeper class, against three computer players. · <sub>HTML</sub>
-- [**ikkis**](https://github.com/shineyrbl-byte/ikkis): Blackjack at the kitchen table, with Nani whispering what to do. · <sub>HTML</sub>
-- [**gol-ghoom**](https://github.com/shineyrbl-byte/gol-ghoom): Roulette at the mela, and a button that shows where the money goes. · <sub>HTML</sub>
-- [**khadiya**](https://github.com/shineyrbl-byte/khadiya): Draw a level on the blackboard, then play it. · <sub>HTML</sub>
-- [**antariksh**](https://github.com/shineyrbl-byte/antariksh): Fly a rocket through the clouds to orbit, dock with a station, and land on the Moon. · <sub>HTML</sub>
-- [**eent-pe-eent**](https://github.com/shineyrbl-byte/eent-pe-eent): Falling bricks. Fill a row and the building grows a floor. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 160 contributions · 35 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 191 contributions · 48 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
