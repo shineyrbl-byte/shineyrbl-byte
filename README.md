@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hacker-dada">hacker-dada</a>: Dada hid something on his 1998 computer. Learn real commands to find it.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/pul-banao">pul-banao</a>: Build a bridge, send a badly overloaded truck across, and see which beam gives up.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,10 +165,14 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**machhar**](https://github.com/shineyrbl-byte/machhar): Mosquitoes with genes. The ones you miss have children, and the children learn.
-- [**bhoot-bangla**](https://github.com/shineyrbl-byte/bhoot-bangla): You are the ghost. They have rented your house. Get them out before morning.
-- [**chappal-strike**](https://github.com/shineyrbl-byte/chappal-strike): Mummy has one chappal, a curling throw, and no patience left.
-- [**chhota-shehar**](https://github.com/shineyrbl-byte/chhota-shehar): A small town where everybody has a name, a job, a walk to work and an opinion.
+- [**pul-banao**](https://github.com/shineyrbl-byte/pul-banao): Build a bridge, send a badly overloaded truck across, and see which beam gives up. · <sub>HTML</sub>
+- [**nagin-dance**](https://github.com/shineyrbl-byte/nagin-dance): You lead the baraat. Turn only on the beat, and do not dance into a parked car. · <sub>HTML</sub>
+- [**hacker-dada**](https://github.com/shineyrbl-byte/hacker-dada): Dada hid something on his 1998 computer. Learn real commands to find it. · <sub>HTML</sub>
+- [**museum-chor**](https://github.com/shineyrbl-byte/museum-chor): A heist on tiles. You move once, then every guard, camera and laser moves once. · <sub>HTML</sub>
+- [**machhar**](https://github.com/shineyrbl-byte/machhar): Mosquitoes with genes. The ones you miss have children, and the children learn. · <sub>HTML</sub>
+- [**bhoot-bangla**](https://github.com/shineyrbl-byte/bhoot-bangla): You are the ghost. They have rented your house. Get them out before morning. · <sub>HTML</sub>
+- [**chappal-strike**](https://github.com/shineyrbl-byte/chappal-strike): Mummy has one chappal, a curling throw, and no patience left. · <sub>HTML</sub>
+- [**chhota-shehar**](https://github.com/shineyrbl-byte/chhota-shehar): A small town where everybody has a name, a job, a walk to work and an opinion. · <sub>HTML</sub>
 - [**pressure-cooker**](https://github.com/shineyrbl-byte/pressure-cooker): Five cookers, all whistling. Did that one have three, or four? · <sub>HTML</sub>
 - [**awaaz-ka-jaadu**](https://github.com/shineyrbl-byte/awaaz-ka-jaadu): Hum, and the bird flies. High note up, low note down. · <sub>HTML</sub>
 - [**rocket-jugaad**](https://github.com/shineyrbl-byte/rocket-jugaad): Build a rocket from scrap and fly it into a real orbit. · <sub>HTML</sub>
@@ -176,10 +180,6 @@ flowchart TD
 - [**gupt-sandesh**](https://github.com/shineyrbl-byte/gupt-sandesh): Seven stolen letters, seven kinds of lock, and a machine that explains how it breaks them. · <sub>HTML</sub>
 - [**rangoli-reaction**](https://github.com/shineyrbl-byte/rangoli-reaction): Coloured powder that falls, piles up, mixes, burns and washes away. · <sub>HTML</sub>
 - [**dilli-traffic**](https://github.com/shineyrbl-byte/dilli-traffic): You run twelve traffic signals. A machine runs the same city at the same time. · <sub>HTML</sub>
-- [**bhool-bhulaiyaa-3d**](https://github.com/shineyrbl-byte/bhool-bhulaiyaa-3d): A haveli whose rooms do not fit together. Corridors join up with themselves, and huts are bigger inside. · <sub>HTML</sub>
-- [**code-kabaddi**](https://github.com/shineyrbl-byte/code-kabaddi): Write a few lines of code and your team plays kabaddi with them. · <sub>JavaScript</sub>
-- [**bijli-board**](https://github.com/shineyrbl-byte/bijli-board): You get one tiny part, called NAND. Nine boards later you have built a computer. · <sub>HTML</sub>
-- [**asli-ya-nakli**](https://github.com/shineyrbl-byte/asli-ya-nakli): You check signatures at a bank. The bank has bought a machine that knows nothing on Monday and is very good by Friday. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 229 contributions · 65 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 234 contributions · 69 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
