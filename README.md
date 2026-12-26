@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/bandar-swing">bandar-swing</a>: A monkey, a street full of electric poles, and one very long arm.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/tiny-planet">tiny-planet</a>: A planet so small that you can walk around it before your chai gets cold.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**bandar-swing**](https://github.com/shineyrbl-byte/bandar-swing): A monkey, a street full of electric poles, and one very long arm.
+- [**tiny-planet**](https://github.com/shineyrbl-byte/tiny-planet): A planet so small that you can walk around it before your chai gets cold. · <sub>HTML</sub>
+- [**typing-dhaba**](https://github.com/shineyrbl-byte/typing-dhaba): Hungry truck drivers shout. Type their orders before they drive away. · <sub>HTML</sub>
+- [**satte-pe-satta**](https://github.com/shineyrbl-byte/satte-pe-satta): The seven of hearts opens, and everybody hides the card you need. · <sub>HTML</sub>
+- [**chai-empire**](https://github.com/shineyrbl-byte/chai-empire): Start with one kettle. Finish on the moon. · <sub>HTML</sub>
+- [**ulta-pulta**](https://github.com/shineyrbl-byte/ulta-pulta): A house where gravity is only an opinion. Tilt it, find the key, get to the door. · <sub>HTML</sub>
+- [**dabbawala-route**](https://github.com/shineyrbl-byte/dabbawala-route): Hot lunch boxes, one bicycle and a hungry city. Find the shortest way. · <sub>HTML</sub>
+- [**pehelwan-sumo**](https://github.com/shineyrbl-byte/pehelwan-sumo): Mud, moustaches and a ring that gets smaller. Push everybody else out. · <sub>HTML</sub>
+- [**naav-race**](https://github.com/shineyrbl-byte/naav-race): A Kerala snake boat race. Keep the rhythm, and know when to push. · <sub>HTML</sub>
+- [**kabootar-post**](https://github.com/shineyrbl-byte/kabootar-post): You are a pigeon with a government job. Deliver the letters, in any weather. · <sub>HTML</sub>
+- [**bandar-swing**](https://github.com/shineyrbl-byte/bandar-swing): A monkey, a street full of electric poles, and one very long arm. · <sub>HTML</sub>
 - [**chess-engine-duel**](https://github.com/shineyrbl-byte/chess-engine-duel): Five chess engines with five bad personalities. Watch them fight, or sit down yourself. · <sub>HTML</sub>
 - [**zombie-mohalla**](https://github.com/shineyrbl-byte/zombie-mohalla): A message with a rose on it is spreading through the colony. Stop it before breakfast. · <sub>HTML</sub>
 - [**dj-baraat**](https://github.com/shineyrbl-byte/dj-baraat): A loop machine for a wedding procession. Keep the uncles dancing. · <sub>HTML</sub>
 - [**saanp-seedhi**](https://github.com/shineyrbl-byte/saanp-seedhi): Snakes and ladders where you roll two dice, choose one, and keep a mongoose in your pocket. · <sub>HTML</sub>
 - [**panipat-hex**](https://github.com/shineyrbl-byte/panipat-hex): A small war on hexagons about the only question that matters. · <sub>HTML</sub>
-- [**bhootiya-group**](https://github.com/shineyrbl-byte/bhootiya-group): Somebody in the family group is not themselves tonight. Find the ghost by the way it types. · <sub>JavaScript</sub>
-- [**rangoli-nonogram**](https://github.com/shineyrbl-byte/rangoli-nonogram): Number puzzles that turn into rangoli. No guessing, only thinking. · <sub>HTML</sub>
-- [**mirror-mahal**](https://github.com/shineyrbl-byte/mirror-mahal): Turn the mirrors, mix the light and light up every lamp in the palace. · <sub>HTML</sub>
-- [**pani-puri-panic**](https://github.com/shineyrbl-byte/pani-puri-panic): Everybody says what they want once. Remember it, and keep the puris coming. · <sub>HTML</sub>
-- [**thela-racing**](https://github.com/shineyrbl-byte/thela-racing): Five fruit carts, one long hill and no brakes worth the name. Bring the mangoes down. · <sub>HTML</sub>
-- [**voxel-village**](https://github.com/shineyrbl-byte/voxel-village): Build a village out of blocks. Seven villagers have seven wishes. · <sub>HTML</sub>
-- [**parking-jam**](https://github.com/shineyrbl-byte/parking-jam): The lane is full of cars and everybody has gone for chai. Get the auto out. · <sub>JavaScript</sub>
-- [**cheenti-colony**](https://github.com/shineyrbl-byte/cheenti-colony): Two hundred ants, one nest and no map. Lead them to the sugar with drops and chalk. · <sub>HTML</sub>
-- [**rummy-raat**](https://github.com/shineyrbl-byte/rummy-raat): Thirteen-card rummy with Nani and Mama ji. The stakes are cashew nuts, and the cashews are pretend. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 287 contributions · 95 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 305 contributions · 104 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
