@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/pul-banao">pul-banao</a>: Build a bridge, send a badly overloaded truck across, and see which beam gives up.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/ladoo-chor">ladoo-chor</a>: One ladoo is missing. Six relatives. Five tell the truth.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,11 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**ladoo-chor**](https://github.com/shineyrbl-byte/ladoo-chor): One ladoo is missing. Six relatives. Five tell the truth. · <sub>HTML</sub>
+- [**time-loop-chai**](https://github.com/shineyrbl-byte/time-loop-chai): The same sixty seconds at a small station, until you get them right. · <sub>HTML</sub>
+- [**fluid-monsoon**](https://github.com/shineyrbl-byte/fluid-monsoon): The rain is real water. Draw walls, send it into the pond, and keep the houses dry. · <sub>HTML</sub>
+- [**black-hole-golf**](https://github.com/shineyrbl-byte/black-hole-golf): Golf in space. Every planet bends your shot, and black holes keep the ball. · <sub>HTML</sub>
+- [**dungeon-haveli**](https://github.com/shineyrbl-byte/dungeon-haveli): A haunted haveli that is built again every night. Go down six floors and cancel the rent. · <sub>HTML</sub>
 - [**pul-banao**](https://github.com/shineyrbl-byte/pul-banao): Build a bridge, send a badly overloaded truck across, and see which beam gives up. · <sub>HTML</sub>
 - [**nagin-dance**](https://github.com/shineyrbl-byte/nagin-dance): You lead the baraat. Turn only on the beat, and do not dance into a parked car. · <sub>HTML</sub>
 - [**hacker-dada**](https://github.com/shineyrbl-byte/hacker-dada): Dada hid something on his 1998 computer. Learn real commands to find it. · <sub>HTML</sub>
@@ -175,11 +180,6 @@ flowchart TD
 - [**chhota-shehar**](https://github.com/shineyrbl-byte/chhota-shehar): A small town where everybody has a name, a job, a walk to work and an opinion. · <sub>HTML</sub>
 - [**pressure-cooker**](https://github.com/shineyrbl-byte/pressure-cooker): Five cookers, all whistling. Did that one have three, or four? · <sub>HTML</sub>
 - [**awaaz-ka-jaadu**](https://github.com/shineyrbl-byte/awaaz-ka-jaadu): Hum, and the bird flies. High note up, low note down. · <sub>HTML</sub>
-- [**rocket-jugaad**](https://github.com/shineyrbl-byte/rocket-jugaad): Build a rocket from scrap and fly it into a real orbit. · <sub>HTML</sub>
-- [**sabse-bada-jhooth**](https://github.com/shineyrbl-byte/sabse-bada-jhooth): The card game Bluff, against four relatives. Each of them has a tell. · <sub>HTML</sub>
-- [**gupt-sandesh**](https://github.com/shineyrbl-byte/gupt-sandesh): Seven stolen letters, seven kinds of lock, and a machine that explains how it breaks them. · <sub>HTML</sub>
-- [**rangoli-reaction**](https://github.com/shineyrbl-byte/rangoli-reaction): Coloured powder that falls, piles up, mixes, burns and washes away. · <sub>HTML</sub>
-- [**dilli-traffic**](https://github.com/shineyrbl-byte/dilli-traffic): You run twelve traffic signals. A machine runs the same city at the same time. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 234 contributions · 69 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 245 contributions · 74 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
