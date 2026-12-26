@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/antakshari-atka">antakshari-atka</a>: Antakshari with a ticking bomb. One phone, two to ten people.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/chor-seekho">chor-seekho</a>: Sixty thieves with small brains come to rob your safe every night for ten nights. They learn. You move things around.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**gupt-sandesh**](https://github.com/shineyrbl-byte/gupt-sandesh): Seven stolen letters, seven kinds of lock, and a machine that explains how it breaks them. · <sub>HTML</sub>
+- [**rangoli-reaction**](https://github.com/shineyrbl-byte/rangoli-reaction): Coloured powder that falls, piles up, mixes, burns and washes away. · <sub>HTML</sub>
+- [**dilli-traffic**](https://github.com/shineyrbl-byte/dilli-traffic): You run twelve traffic signals. A machine runs the same city at the same time. · <sub>HTML</sub>
+- [**bhool-bhulaiyaa-3d**](https://github.com/shineyrbl-byte/bhool-bhulaiyaa-3d): A haveli whose rooms do not fit together. Corridors join up with themselves, and huts are bigger inside. · <sub>HTML</sub>
+- [**code-kabaddi**](https://github.com/shineyrbl-byte/code-kabaddi): Write a few lines of code and your team plays kabaddi with them. · <sub>JavaScript</sub>
+- [**bijli-board**](https://github.com/shineyrbl-byte/bijli-board): You get one tiny part, called NAND. Nine boards later you have built a computer. · <sub>HTML</sub>
+- [**asli-ya-nakli**](https://github.com/shineyrbl-byte/asli-ya-nakli): You check signatures at a bank. The bank has bought a machine that knows nothing on Monday and is very good by Friday. · <sub>HTML</sub>
+- [**chor-seekho**](https://github.com/shineyrbl-byte/chor-seekho): Sixty thieves with small brains come to rob your safe every night for ten nights. They learn. You move things around. · <sub>HTML</sub>
+- [**haath-ka-jaadu**](https://github.com/shineyrbl-byte/haath-ka-jaadu): Ghosts walk up the path. Each one is afraid of a hand shape. Make it at your camera and the spell flies. · <sub>HTML</sub>
 - [**udd-gaya**](https://github.com/shineyrbl-byte/udd-gaya): A pigeon is flying off with your chips. Take them back before it goes. Pretend chips only. · <sub>HTML</sub>
 - [**jhandi-munda**](https://github.com/shineyrbl-byte/jhandi-munda): The six-dice game from the mela, with pretend chips. · <sub>HTML</sub>
 - [**andar-bahar**](https://github.com/shineyrbl-byte/andar-bahar): One card in the middle. Will its twin land inside or outside? Pretend chips only. · <sub>HTML</sub>
 - [**teen-patti**](https://github.com/shineyrbl-byte/teen-patti): Three cards against three relatives, with pretend chips. · <sub>JavaScript</sub>
 - [**lift-band-hai**](https://github.com/shineyrbl-byte/lift-band-hai): An escape puzzle in a stuck lift with four neighbours. · <sub>HTML</sub>
 - [**chai-tapri**](https://github.com/shineyrbl-byte/chai-tapri): Run a tea stall in the rain. Remember the order and pour without spilling. · <sub>HTML</sub>
-- [**shaadi-buffet**](https://github.com/shineyrbl-byte/shaadi-buffet): Balance your plate, find the paneer, and get past the relatives. · <sub>HTML</sub>
-- [**monkey-chor**](https://github.com/shineyrbl-byte/monkey-chor): You are the temple monkey. Steal chappals while the guard looks away. · <sub>HTML</sub>
-- [**gully-cricket**](https://github.com/shineyrbl-byte/gully-cricket): One-tap batting in a narrow lane, with house rules. · <sub>HTML</sub>
-- [**ludo-badla**](https://github.com/shineyrbl-byte/ludo-badla): Ludo with revenge cards. Get cut, get even. · <sub>HTML</sub>
-- [**carrom-board**](https://github.com/shineyrbl-byte/carrom-board): A proper carrom board: flick, pot, and cover the queen. · <sub>HTML</sub>
-- [**filmy-charades**](https://github.com/shineyrbl-byte/filmy-charades): Hold the phone to your forehead while your friends act out the film. · <sub>HTML</sub>
-- [**chidiya-ud**](https://github.com/shineyrbl-byte/chidiya-ud): The childhood finger game on one phone: lift your finger only if it flies. · <sub>HTML</sub>
-- [**raja-mantri**](https://github.com/shineyrbl-byte/raja-mantri): The chit game from childhood, on everyone’s own phone. · <sub>HTML</sub>
-- [**light-gayi**](https://github.com/shineyrbl-byte/light-gayi): The power is out. Find five candles with one torch, before whatever is in the house finds you. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 191 contributions · 48 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 210 contributions · 57 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
