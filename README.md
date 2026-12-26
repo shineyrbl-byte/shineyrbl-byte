@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/chor-seekho">chor-seekho</a>: Sixty thieves with small brains come to rob your safe every night for ten nights. They learn. You move things around.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hacker-dada">hacker-dada</a>: Dada hid something on his 1998 computer. Learn real commands to find it.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,14 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**machhar**](https://github.com/shineyrbl-byte/machhar): Mosquitoes with genes. The ones you miss have children, and the children learn.
+- [**bhoot-bangla**](https://github.com/shineyrbl-byte/bhoot-bangla): You are the ghost. They have rented your house. Get them out before morning.
+- [**chappal-strike**](https://github.com/shineyrbl-byte/chappal-strike): Mummy has one chappal, a curling throw, and no patience left.
+- [**chhota-shehar**](https://github.com/shineyrbl-byte/chhota-shehar): A small town where everybody has a name, a job, a walk to work and an opinion.
+- [**pressure-cooker**](https://github.com/shineyrbl-byte/pressure-cooker): Five cookers, all whistling. Did that one have three, or four? · <sub>HTML</sub>
+- [**awaaz-ka-jaadu**](https://github.com/shineyrbl-byte/awaaz-ka-jaadu): Hum, and the bird flies. High note up, low note down. · <sub>HTML</sub>
+- [**rocket-jugaad**](https://github.com/shineyrbl-byte/rocket-jugaad): Build a rocket from scrap and fly it into a real orbit. · <sub>HTML</sub>
+- [**sabse-bada-jhooth**](https://github.com/shineyrbl-byte/sabse-bada-jhooth): The card game Bluff, against four relatives. Each of them has a tell. · <sub>HTML</sub>
 - [**gupt-sandesh**](https://github.com/shineyrbl-byte/gupt-sandesh): Seven stolen letters, seven kinds of lock, and a machine that explains how it breaks them. · <sub>HTML</sub>
 - [**rangoli-reaction**](https://github.com/shineyrbl-byte/rangoli-reaction): Coloured powder that falls, piles up, mixes, burns and washes away. · <sub>HTML</sub>
 - [**dilli-traffic**](https://github.com/shineyrbl-byte/dilli-traffic): You run twelve traffic signals. A machine runs the same city at the same time. · <sub>HTML</sub>
@@ -172,14 +180,6 @@ flowchart TD
 - [**code-kabaddi**](https://github.com/shineyrbl-byte/code-kabaddi): Write a few lines of code and your team plays kabaddi with them. · <sub>JavaScript</sub>
 - [**bijli-board**](https://github.com/shineyrbl-byte/bijli-board): You get one tiny part, called NAND. Nine boards later you have built a computer. · <sub>HTML</sub>
 - [**asli-ya-nakli**](https://github.com/shineyrbl-byte/asli-ya-nakli): You check signatures at a bank. The bank has bought a machine that knows nothing on Monday and is very good by Friday. · <sub>HTML</sub>
-- [**chor-seekho**](https://github.com/shineyrbl-byte/chor-seekho): Sixty thieves with small brains come to rob your safe every night for ten nights. They learn. You move things around. · <sub>HTML</sub>
-- [**haath-ka-jaadu**](https://github.com/shineyrbl-byte/haath-ka-jaadu): Ghosts walk up the path. Each one is afraid of a hand shape. Make it at your camera and the spell flies. · <sub>HTML</sub>
-- [**udd-gaya**](https://github.com/shineyrbl-byte/udd-gaya): A pigeon is flying off with your chips. Take them back before it goes. Pretend chips only. · <sub>HTML</sub>
-- [**jhandi-munda**](https://github.com/shineyrbl-byte/jhandi-munda): The six-dice game from the mela, with pretend chips. · <sub>HTML</sub>
-- [**andar-bahar**](https://github.com/shineyrbl-byte/andar-bahar): One card in the middle. Will its twin land inside or outside? Pretend chips only. · <sub>HTML</sub>
-- [**teen-patti**](https://github.com/shineyrbl-byte/teen-patti): Three cards against three relatives, with pretend chips. · <sub>JavaScript</sub>
-- [**lift-band-hai**](https://github.com/shineyrbl-byte/lift-band-hai): An escape puzzle in a stuck lift with four neighbours. · <sub>HTML</sub>
-- [**chai-tapri**](https://github.com/shineyrbl-byte/chai-tapri): Run a tea stall in the rain. Remember the order and pour without spilling. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 210 contributions · 57 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 229 contributions · 65 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
