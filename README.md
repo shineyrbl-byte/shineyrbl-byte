@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/ladoo-chor">ladoo-chor</a>: One ladoo is missing. Six relatives. Five tell the truth.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/voxel-village">voxel-village</a>: Build a village out of blocks. Seven villagers have seven wishes.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**voxel-village**](https://github.com/shineyrbl-byte/voxel-village): Build a village out of blocks. Seven villagers have seven wishes. · <sub>HTML</sub>
+- [**parking-jam**](https://github.com/shineyrbl-byte/parking-jam): The lane is full of cars and everybody has gone for chai. Get the auto out. · <sub>JavaScript</sub>
+- [**cheenti-colony**](https://github.com/shineyrbl-byte/cheenti-colony): Two hundred ants, one nest and no map. Lead them to the sugar with drops and chalk. · <sub>HTML</sub>
+- [**rummy-raat**](https://github.com/shineyrbl-byte/rummy-raat): Thirteen-card rummy with Nani and Mama ji. The stakes are cashew nuts, and the cashews are pretend. · <sub>HTML</sub>
+- [**tabla-hero**](https://github.com/shineyrbl-byte/tabla-hero): A concert in four lanes. Hit the bols in time, or the crowd goes home. · <sub>HTML</sub>
+- [**holi-hamla**](https://github.com/shineyrbl-byte/holi-hamla): Four people, four colours, one lane. Paint more of it than anybody else in one minute. · <sub>HTML</sub>
+- [**aunty-colony**](https://github.com/shineyrbl-byte/aunty-colony): Tower defence. The salesmen are coming, and only the aunties can stop them. · <sub>HTML</sub>
+- [**hinglish-wordle**](https://github.com/shineyrbl-byte/hinglish-wordle): Guess the five-letter Hinglish word in six tries. A new one every day. · <sub>JavaScript</sub>
+- [**night-train**](https://github.com/shineyrbl-byte/night-train): A death in First AC. Thick fog, six passengers and one broken watch. · <sub>HTML</sub>
+- [**pinball-mela**](https://github.com/shineyrbl-byte/pinball-mela): A pinball table from the village fair. Light up M, E, L, A and three balls come at once. · <sub>HTML</sub>
 - [**ladoo-chor**](https://github.com/shineyrbl-byte/ladoo-chor): One ladoo is missing. Six relatives. Five tell the truth. · <sub>HTML</sub>
 - [**time-loop-chai**](https://github.com/shineyrbl-byte/time-loop-chai): The same sixty seconds at a small station, until you get them right. · <sub>HTML</sub>
 - [**fluid-monsoon**](https://github.com/shineyrbl-byte/fluid-monsoon): The rain is real water. Draw walls, send it into the pond, and keep the houses dry. · <sub>HTML</sub>
 - [**black-hole-golf**](https://github.com/shineyrbl-byte/black-hole-golf): Golf in space. Every planet bends your shot, and black holes keep the ball. · <sub>HTML</sub>
 - [**dungeon-haveli**](https://github.com/shineyrbl-byte/dungeon-haveli): A haunted haveli that is built again every night. Go down six floors and cancel the rent. · <sub>HTML</sub>
-- [**pul-banao**](https://github.com/shineyrbl-byte/pul-banao): Build a bridge, send a badly overloaded truck across, and see which beam gives up. · <sub>HTML</sub>
-- [**nagin-dance**](https://github.com/shineyrbl-byte/nagin-dance): You lead the baraat. Turn only on the beat, and do not dance into a parked car. · <sub>HTML</sub>
-- [**hacker-dada**](https://github.com/shineyrbl-byte/hacker-dada): Dada hid something on his 1998 computer. Learn real commands to find it. · <sub>HTML</sub>
-- [**museum-chor**](https://github.com/shineyrbl-byte/museum-chor): A heist on tiles. You move once, then every guard, camera and laser moves once. · <sub>HTML</sub>
-- [**machhar**](https://github.com/shineyrbl-byte/machhar): Mosquitoes with genes. The ones you miss have children, and the children learn. · <sub>HTML</sub>
-- [**bhoot-bangla**](https://github.com/shineyrbl-byte/bhoot-bangla): You are the ghost. They have rented your house. Get them out before morning. · <sub>HTML</sub>
-- [**chappal-strike**](https://github.com/shineyrbl-byte/chappal-strike): Mummy has one chappal, a curling throw, and no patience left. · <sub>HTML</sub>
-- [**chhota-shehar**](https://github.com/shineyrbl-byte/chhota-shehar): A small town where everybody has a name, a job, a walk to work and an opinion. · <sub>HTML</sub>
-- [**pressure-cooker**](https://github.com/shineyrbl-byte/pressure-cooker): Five cookers, all whistling. Did that one have three, or four? · <sub>HTML</sub>
-- [**awaaz-ka-jaadu**](https://github.com/shineyrbl-byte/awaaz-ka-jaadu): Hum, and the bird flies. High note up, low note down. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 245 contributions · 74 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 265 contributions · 84 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
