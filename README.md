@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/patta-poker">patta-poker</a>: Texas Hold&#x27;em on a suitcase in sleeper class, against three computer players.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/raja-mantri">raja-mantri</a>: The chit game from childhood, on everyone’s own phone.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**raja-mantri**](https://github.com/shineyrbl-byte/raja-mantri): The chit game from childhood, on everyone’s own phone. · <sub>HTML</sub>
+- [**light-gayi**](https://github.com/shineyrbl-byte/light-gayi): The power is out. Find five candles with one torch, before whatever is in the house finds you. · <sub>HTML</sub>
+- [**local-train**](https://github.com/shineyrbl-byte/local-train): Squeeze through a packed Mumbai local to the right door before your station. · <sub>HTML</sub>
+- [**jugaad**](https://github.com/shineyrbl-byte/jugaad): Eight physics puzzles: get the ball into the bucket with a plank, a clothes line, a fan and a goat. · <sub>HTML</sub>
+- [**antakshari-atka**](https://github.com/shineyrbl-byte/antakshari-atka): Antakshari with a ticking bomb. One phone, two to ten people. · <sub>HTML</sub>
+- [**dabba-pack**](https://github.com/shineyrbl-byte/dabba-pack): A tiffin packing puzzle against the clock. Keep the dal away from the roti. · <sub>HTML</sub>
+- [**gilli-danda**](https://github.com/shineyrbl-byte/gilli-danda): The old street game with one button: flick the gilli up, then hit it as far as you can. · <sub>HTML</sub>
+- [**auto-meter**](https://github.com/shineyrbl-byte/auto-meter): Drive an auto through traffic, cows and potholes before your passenger gives up on you. · <sub>HTML</sub>
+- [**patang**](https://github.com/shineyrbl-byte/patang): A kite fighting game from the rooftop: hold to pull your string, saw through the others, and do not pull so hard that yours snaps. · <sub>HTML</sub>
 - [**patta-poker**](https://github.com/shineyrbl-byte/patta-poker): Texas Hold'em on a suitcase in sleeper class, against three computer players. · <sub>HTML</sub>
 - [**ikkis**](https://github.com/shineyrbl-byte/ikkis): Blackjack at the kitchen table, with Nani whispering what to do. · <sub>HTML</sub>
 - [**gol-ghoom**](https://github.com/shineyrbl-byte/gol-ghoom): Roulette at the mela, and a button that shows where the money goes. · <sub>HTML</sub>
 - [**khadiya**](https://github.com/shineyrbl-byte/khadiya): Draw a level on the blackboard, then play it. · <sub>HTML</sub>
 - [**antariksh**](https://github.com/shineyrbl-byte/antariksh): Fly a rocket through the clouds to orbit, dock with a station, and land on the Moon. · <sub>HTML</sub>
 - [**eent-pe-eent**](https://github.com/shineyrbl-byte/eent-pe-eent): Falling bricks. Fill a row and the building grows a floor. · <sub>HTML</sub>
-- [**late-again**](https://github.com/shineyrbl-byte/late-again): Invent excuses. Your boss remembers them all. · <sub>JavaScript</sub>
-- [**hostel-warden**](https://github.com/shineyrbl-byte/hostel-warden): Past curfew. Tiptoe, and freeze when he wakes. · <sub>JavaScript</sub>
-- [**rishta-aunty**](https://github.com/shineyrbl-byte/rishta-aunty): Yes or no? Every answer costs you something. · <sub>JavaScript</sub>
-- [**kaun-khaya**](https://github.com/shineyrbl-byte/kaun-khaya): The last gulab jamun is gone. Question the family and find the thief. · <sub>JavaScript</sub>
-- [**kal-karunga**](https://github.com/shineyrbl-byte/kal-karunga): A monster eats your excuses. Five minutes of work makes him shrink. · <sub>JavaScript</sub>
-- [**phir-kya-hua**](https://github.com/shineyrbl-byte/phir-kya-hua): Every relative is a plant. Call them before it wilts, and keep their stories. · <sub>HTML</sub>
-- [**kitaab-express**](https://github.com/shineyrbl-byte/kitaab-express): Read pages, move a train from New Delhi to Kanyakumari, and remember what you read. · <sub>JavaScript</sub>
-- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch. · <sub>JavaScript</sub>
-- [**ungli-taal**](https://github.com/shineyrbl-byte/ungli-taal): Learn four real tabla rhythms with your fingers. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 142 contributions · 26 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 160 contributions · 35 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
