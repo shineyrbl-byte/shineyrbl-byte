@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/akhada">akhada</a>: Wrestle with your push-ups. Your nose is the punch.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,10 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**kitaab-express**](https://github.com/shineyrbl-byte/kitaab-express): Read pages, move a train from New Delhi to Kanyakumari, and remember what you read.
+- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch.
+- [**ungli-taal**](https://github.com/shineyrbl-byte/ungli-taal): Learn four real tabla rhythms with your fingers.
+- [**mohalla-masti**](https://github.com/shineyrbl-byte/mohalla-masti): Four tiny browser games from one very nosy building · <sub>JavaScript</sub>
 - [**mol-bhav**](https://github.com/shineyrbl-byte/mol-bhav): A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet. · <sub>JavaScript</sub>
 - [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than 'I don't know'. LARPATHON 2026. · <sub>TypeScript</sub>
 - [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
@@ -176,10 +180,6 @@ flowchart TD
 - [**tidal**](https://github.com/shineyrbl-byte/tidal): 🌊 Tidal: count a child's breathing with any phone camera. Contactless respiratory-rate counter for pneumonia screening (WHO IMCI thresholds), on-device and offline. Submitted to GenHacks 2026, Healthcare track. · <sub>TypeScript</sub>
 - [**firebreak**](https://github.com/shineyrbl-byte/firebreak): 🔥 Firebreak: find the hidden battery before it reaches the bin lorry. Search, on-device photo AI or tell-tale questions → fire risk, prep steps, nearest OpenStreetMap drop-off. Held-out photo ID: 89% top-1, 0 dangerous misses. Arbiter Hacks V1, Rethinking Waste (submitted). · <sub>TypeScript</sub>
 - [**hearsay**](https://github.com/shineyrbl-byte/hearsay): 🗣️ Hearsay: your customer interviews, cross-examined. An AI agent on free open-weight models turns discovery transcripts into a grounded evidence board, with a blind call and the founder deciding every verdict. AI Agents for Founders Challenge (HETIC 2026, submitted). · <sub>TypeScript</sub>
-- [**preflight**](https://github.com/shineyrbl-byte/preflight): ✈️ Preflight: catch hackathon submission mistakes before the judges do. Paste the rules: every requirement is quoted, and your repo and video are checked live. Silicon Valley Buildathon 2026 (submitted). · <sub>TypeScript</sub>
-- [**pulsekeeper**](https://github.com/shineyrbl-byte/pulsekeeper): 🫀 Pulsekeeper: a safety-critical infusion pump controller for QNX 8.0. Pulse-driven 1 kHz loop, /dev/pump resource manager, kill-the-driver fault isolation, SCHED_SPORADIC budgets, on-device occlusion AI. QNX Global Hackathon 2026 (submitted). · <sub>C</sub>
-- [**nightshift**](https://github.com/shineyrbl-byte/nightshift): 🌙 Nightshift: AI on-call engineer for AWS. A Strands agent on Amazon Bedrock triages CloudWatch alarms with read-only evidence and writes a root-cause report. 22/24 correct on scored incidents, ~16 s and $0.035 per triage. · <sub>Python</sub>
-- [**feelable**](https://github.com/shineyrbl-byte/feelable): 🖐️ Feelable: turn any photo into something a blind person can touch. On-device Depth Anything V2 + DETR shape a 3D-printable tactile relief with a Braille label, or let you feel it now via sound and vibration. AI OpenBuild 2026- Hackathon Winner. · <sub>TypeScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 108 contributions · 10 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 117 contributions · 14 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
