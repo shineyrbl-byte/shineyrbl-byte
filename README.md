@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mohalla-masti">mohalla-masti</a>: Four tiny browser games from one very nosy building
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/patta-poker">patta-poker</a>: Texas Hold&#x27;em on a suitcase in sleeper class, against three computer players.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**hostel-warden**](https://github.com/shineyrbl-byte/hostel-warden): Past curfew. Tiptoe, and freeze when he wakes. · <sub>JavaScript</sub>
+- [**patta-poker**](https://github.com/shineyrbl-byte/patta-poker): Texas Hold'em on a suitcase in sleeper class, against three computer players. · <sub>HTML</sub>
+- [**ikkis**](https://github.com/shineyrbl-byte/ikkis): Blackjack at the kitchen table, with Nani whispering what to do. · <sub>HTML</sub>
+- [**gol-ghoom**](https://github.com/shineyrbl-byte/gol-ghoom): Roulette at the mela, and a button that shows where the money goes. · <sub>HTML</sub>
+- [**khadiya**](https://github.com/shineyrbl-byte/khadiya): Draw a level on the blackboard, then play it. · <sub>HTML</sub>
+- [**antariksh**](https://github.com/shineyrbl-byte/antariksh): Fly a rocket through the clouds to orbit, dock with a station, and land on the Moon. · <sub>HTML</sub>
+- [**eent-pe-eent**](https://github.com/shineyrbl-byte/eent-pe-eent): Falling bricks. Fill a row and the building grows a floor. · <sub>HTML</sub>
 - [**late-again**](https://github.com/shineyrbl-byte/late-again): Invent excuses. Your boss remembers them all. · <sub>JavaScript</sub>
+- [**hostel-warden**](https://github.com/shineyrbl-byte/hostel-warden): Past curfew. Tiptoe, and freeze when he wakes. · <sub>JavaScript</sub>
 - [**rishta-aunty**](https://github.com/shineyrbl-byte/rishta-aunty): Yes or no? Every answer costs you something. · <sub>JavaScript</sub>
 - [**kaun-khaya**](https://github.com/shineyrbl-byte/kaun-khaya): The last gulab jamun is gone. Question the family and find the thief. · <sub>JavaScript</sub>
-- [**phir-kya-hua**](https://github.com/shineyrbl-byte/phir-kya-hua): Every relative is a plant. Call them before it wilts, and keep their stories. · <sub>HTML</sub>
 - [**kal-karunga**](https://github.com/shineyrbl-byte/kal-karunga): A monster eats your excuses. Five minutes of work makes him shrink. · <sub>JavaScript</sub>
-- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch. · <sub>JavaScript</sub>
+- [**phir-kya-hua**](https://github.com/shineyrbl-byte/phir-kya-hua): Every relative is a plant. Call them before it wilts, and keep their stories. · <sub>HTML</sub>
 - [**kitaab-express**](https://github.com/shineyrbl-byte/kitaab-express): Read pages, move a train from New Delhi to Kanyakumari, and remember what you read. · <sub>JavaScript</sub>
+- [**akhada**](https://github.com/shineyrbl-byte/akhada): Wrestle with your push-ups. Your nose is the punch. · <sub>JavaScript</sub>
 - [**ungli-taal**](https://github.com/shineyrbl-byte/ungli-taal): Learn four real tabla rhythms with your fingers. · <sub>JavaScript</sub>
-- [**mohalla-masti**](https://github.com/shineyrbl-byte/mohalla-masti): Four tiny browser games from one very nosy building · <sub>JavaScript</sub>
-- [**mol-bhav**](https://github.com/shineyrbl-byte/mol-bhav): A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet. · <sub>JavaScript</sub>
-- [**receipts**](https://github.com/shineyrbl-byte/receipts): 🧾 Receipts: the viva game. An AI professor reads a real GitHub repo and grills you on your own code; every answer is checked against the actual lines. Bluffing costs more than 'I don't know'. LARPATHON 2026. · <sub>TypeScript</sub>
-- [**Cricket-3D**](https://github.com/shineyrbl-byte/Cricket-3D): A playable 3D cricket batting game built with Three.js. · <sub>JavaScript</sub>
-- [**sealed-santa**](https://github.com/shineyrbl-byte/sealed-santa): Secret Santa for friends in different cities — sealed draws, graceful dropouts, and a Strands Agents gift Elf on Amazon Bedrock · <sub>JavaScript</sub>
-- [**talent-market-scout**](https://github.com/shineyrbl-byte/talent-market-scout) · <sub>Python</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 130 contributions · 20 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 142 contributions · 26 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
