@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/voxel-village">voxel-village</a>: Build a village out of blocks. Seven villagers have seven wishes.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/chess-engine-duel">chess-engine-duel</a>: Five chess engines with five bad personalities. Watch them fight, or sit down yourself.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**chess-engine-duel**](https://github.com/shineyrbl-byte/chess-engine-duel): Five chess engines with five bad personalities. Watch them fight, or sit down yourself. · <sub>HTML</sub>
+- [**zombie-mohalla**](https://github.com/shineyrbl-byte/zombie-mohalla): A message with a rose on it is spreading through the colony. Stop it before breakfast. · <sub>HTML</sub>
+- [**dj-baraat**](https://github.com/shineyrbl-byte/dj-baraat): A loop machine for a wedding procession. Keep the uncles dancing. · <sub>HTML</sub>
+- [**saanp-seedhi**](https://github.com/shineyrbl-byte/saanp-seedhi): Snakes and ladders where you roll two dice, choose one, and keep a mongoose in your pocket. · <sub>HTML</sub>
+- [**panipat-hex**](https://github.com/shineyrbl-byte/panipat-hex): A small war on hexagons about the only question that matters. · <sub>HTML</sub>
+- [**bhootiya-group**](https://github.com/shineyrbl-byte/bhootiya-group): Somebody in the family group is not themselves tonight. Find the ghost by the way it types. · <sub>JavaScript</sub>
+- [**rangoli-nonogram**](https://github.com/shineyrbl-byte/rangoli-nonogram): Number puzzles that turn into rangoli. No guessing, only thinking. · <sub>HTML</sub>
+- [**mirror-mahal**](https://github.com/shineyrbl-byte/mirror-mahal): Turn the mirrors, mix the light and light up every lamp in the palace. · <sub>HTML</sub>
+- [**pani-puri-panic**](https://github.com/shineyrbl-byte/pani-puri-panic): Everybody says what they want once. Remember it, and keep the puris coming. · <sub>HTML</sub>
+- [**thela-racing**](https://github.com/shineyrbl-byte/thela-racing): Five fruit carts, one long hill and no brakes worth the name. Bring the mangoes down. · <sub>HTML</sub>
 - [**voxel-village**](https://github.com/shineyrbl-byte/voxel-village): Build a village out of blocks. Seven villagers have seven wishes. · <sub>HTML</sub>
 - [**parking-jam**](https://github.com/shineyrbl-byte/parking-jam): The lane is full of cars and everybody has gone for chai. Get the auto out. · <sub>JavaScript</sub>
 - [**cheenti-colony**](https://github.com/shineyrbl-byte/cheenti-colony): Two hundred ants, one nest and no map. Lead them to the sugar with drops and chalk. · <sub>HTML</sub>
 - [**rummy-raat**](https://github.com/shineyrbl-byte/rummy-raat): Thirteen-card rummy with Nani and Mama ji. The stakes are cashew nuts, and the cashews are pretend. · <sub>HTML</sub>
 - [**tabla-hero**](https://github.com/shineyrbl-byte/tabla-hero): A concert in four lanes. Hit the bols in time, or the crowd goes home. · <sub>HTML</sub>
-- [**holi-hamla**](https://github.com/shineyrbl-byte/holi-hamla): Four people, four colours, one lane. Paint more of it than anybody else in one minute. · <sub>HTML</sub>
-- [**aunty-colony**](https://github.com/shineyrbl-byte/aunty-colony): Tower defence. The salesmen are coming, and only the aunties can stop them. · <sub>HTML</sub>
-- [**hinglish-wordle**](https://github.com/shineyrbl-byte/hinglish-wordle): Guess the five-letter Hinglish word in six tries. A new one every day. · <sub>JavaScript</sub>
-- [**night-train**](https://github.com/shineyrbl-byte/night-train): A death in First AC. Thick fog, six passengers and one broken watch. · <sub>HTML</sub>
-- [**pinball-mela**](https://github.com/shineyrbl-byte/pinball-mela): A pinball table from the village fair. Light up M, E, L, A and three balls come at once. · <sub>HTML</sub>
-- [**ladoo-chor**](https://github.com/shineyrbl-byte/ladoo-chor): One ladoo is missing. Six relatives. Five tell the truth. · <sub>HTML</sub>
-- [**time-loop-chai**](https://github.com/shineyrbl-byte/time-loop-chai): The same sixty seconds at a small station, until you get them right. · <sub>HTML</sub>
-- [**fluid-monsoon**](https://github.com/shineyrbl-byte/fluid-monsoon): The rain is real water. Draw walls, send it into the pond, and keep the houses dry. · <sub>HTML</sub>
-- [**black-hole-golf**](https://github.com/shineyrbl-byte/black-hole-golf): Golf in space. Every planet bends your shot, and black holes keep the ball. · <sub>HTML</sub>
-- [**dungeon-haveli**](https://github.com/shineyrbl-byte/dungeon-haveli): A haunted haveli that is built again every night. Go down six floors and cancel the rent. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 265 contributions · 84 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 285 contributions · 94 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
