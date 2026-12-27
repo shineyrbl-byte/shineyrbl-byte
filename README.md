@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/typing-dhaba">typing-dhaba</a>: Hungry truck drivers shout. Type their orders before they drive away.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mehendi-designer">mehendi-designer</a>: One hand, one cone of mehendi, and nobody to tell you to sit still.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**mehendi-designer**](https://github.com/shineyrbl-byte/mehendi-designer): One hand, one cone of mehendi, and nobody to tell you to sit still. · <sub>HTML</sub>
+- [**pixel-kolam**](https://github.com/shineyrbl-byte/pixel-kolam): One white line walks around every dot and comes back home. Can you make it one line? · <sub>HTML</sub>
+- [**maths-machli**](https://github.com/shineyrbl-byte/maths-machli): You are a hungry fish who is very strict about numbers. · <sub>HTML</sub>
+- [**memory-mandir**](https://github.com/shineyrbl-byte/memory-mandir): The bells sing. You sing back, but the priest keeps changing the rules. · <sub>HTML</sub>
+- [**ashta-chamma**](https://github.com/shineyrbl-byte/ashta-chamma): An old Indian board game: twenty-five squares, four shells, and no mercy for grandparents. · <sub>HTML</sub>
+- [**slot-lab**](https://github.com/shineyrbl-byte/slot-lab): A slot machine with the lid off. Change the numbers and see why the house wins. · <sub>HTML</sub>
+- [**bluff-dice**](https://github.com/shineyrbl-byte/bluff-dice): Everybody hides five dice. Say how many there are in total, or call somebody a liar. · <sub>HTML</sub>
+- [**mandi-trader**](https://github.com/shineyrbl-byte/mandi-trader): One old truck, five markets and thirty days. Buy cheap, sell dear, avoid the goats. · <sub>HTML</sub>
+- [**saree-fold**](https://github.com/shineyrbl-byte/saree-fold): Fold the saree until it looks like the one in the shop window. Aunty is watching. · <sub>HTML</sub>
+- [**water-tanker**](https://github.com/shineyrbl-byte/water-tanker): The tanker comes once a week, and the pipes were joined by somebody with their eyes closed. · <sub>HTML</sub>
 - [**tiny-planet**](https://github.com/shineyrbl-byte/tiny-planet): A planet so small that you can walk around it before your chai gets cold. · <sub>HTML</sub>
 - [**typing-dhaba**](https://github.com/shineyrbl-byte/typing-dhaba): Hungry truck drivers shout. Type their orders before they drive away. · <sub>HTML</sub>
 - [**satte-pe-satta**](https://github.com/shineyrbl-byte/satte-pe-satta): The seven of hearts opens, and everybody hides the card you need. · <sub>HTML</sub>
 - [**chai-empire**](https://github.com/shineyrbl-byte/chai-empire): Start with one kettle. Finish on the moon. · <sub>HTML</sub>
 - [**ulta-pulta**](https://github.com/shineyrbl-byte/ulta-pulta): A house where gravity is only an opinion. Tilt it, find the key, get to the door. · <sub>HTML</sub>
-- [**dabbawala-route**](https://github.com/shineyrbl-byte/dabbawala-route): Hot lunch boxes, one bicycle and a hungry city. Find the shortest way. · <sub>HTML</sub>
-- [**pehelwan-sumo**](https://github.com/shineyrbl-byte/pehelwan-sumo): Mud, moustaches and a ring that gets smaller. Push everybody else out. · <sub>HTML</sub>
-- [**naav-race**](https://github.com/shineyrbl-byte/naav-race): A Kerala snake boat race. Keep the rhythm, and know when to push. · <sub>HTML</sub>
-- [**kabootar-post**](https://github.com/shineyrbl-byte/kabootar-post): You are a pigeon with a government job. Deliver the letters, in any weather. · <sub>HTML</sub>
-- [**bandar-swing**](https://github.com/shineyrbl-byte/bandar-swing): A monkey, a street full of electric poles, and one very long arm. · <sub>HTML</sub>
-- [**chess-engine-duel**](https://github.com/shineyrbl-byte/chess-engine-duel): Five chess engines with five bad personalities. Watch them fight, or sit down yourself. · <sub>HTML</sub>
-- [**zombie-mohalla**](https://github.com/shineyrbl-byte/zombie-mohalla): A message with a rose on it is spreading through the colony. Stop it before breakfast. · <sub>HTML</sub>
-- [**dj-baraat**](https://github.com/shineyrbl-byte/dj-baraat): A loop machine for a wedding procession. Keep the uncles dancing. · <sub>HTML</sub>
-- [**saanp-seedhi**](https://github.com/shineyrbl-byte/saanp-seedhi): Snakes and ladders where you roll two dice, choose one, and keep a mongoose in your pocket. · <sub>HTML</sub>
-- [**panipat-hex**](https://github.com/shineyrbl-byte/panipat-hex): A small war on hexagons about the only question that matters. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 308 contributions · 104 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 319 contributions · 114 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
