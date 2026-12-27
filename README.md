@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/tiny-planet">tiny-planet</a>: A planet so small that you can walk around it before your chai gets cold.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/typing-dhaba">typing-dhaba</a>: Hungry truck drivers shout. Type their orders before they drive away.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 305 contributions · 104 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 308 contributions · 104 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
