@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/madhumakkhi">madhumakkhi</a>: One bee, many flowers, tired wings. Which way do you fly?
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/spelling-shehad">spelling-shehad</a>: Listen, spell, and beat the bee from the other school.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**madhumakkhi**](https://github.com/shineyrbl-byte/madhumakkhi): One bee, many flowers, tired wings. Which way do you fly? · <sub>HTML</sub>
-- [**muhavare**](https://github.com/shineyrbl-byte/muhavare): Why is there something black in the dal, and who sold the horses? · <sub>HTML</sub>
-- [**sitar-strings**](https://github.com/shineyrbl-byte/sitar-strings): Strings you can really pull, five raags, and neighbours with an opinion. · <sub>HTML</sub>
-- [**kapda-aur-hawa**](https://github.com/shineyrbl-byte/kapda-aur-hawa): The washing is wet, the wind is bored, and Papa’s vest wants to see the world. · <sub>HTML</sub>
-- [**quantum-sikka**](https://github.com/shineyrbl-byte/quantum-sikka): A coin that is not heads and not tails, until you look. · <sub>HTML</sub>
-- [**hawa-badminton**](https://github.com/shineyrbl-byte/hawa-badminton): Badminton on the roof. The third player is the wind. · <sub>HTML</sub>
-- [**dosa-dhamaka**](https://github.com/shineyrbl-byte/dosa-dhamaka): Four dosas, five customers, and very little patience. · <sub>HTML</sub>
-- [**kile-ki-raksha**](https://github.com/shineyrbl-byte/kile-ki-raksha): One fort, one road, and the tax collectors are coming. · <sub>HTML</sub>
-- [**lassi-slide**](https://github.com/shineyrbl-byte/lassi-slide): A long counter, a wet glass, and a wedding party that is getting impatient. · <sub>HTML</sub>
-- [**paheli-baba**](https://github.com/shineyrbl-byte/paheli-baba): He knows everything, and says it as unclearly as possible. · <sub>HTML</sub>
-- [**alag-kaun**](https://github.com/shineyrbl-byte/alag-kaun): A photo of Sharma-ji, thirty-six times. One of them is a fake. · <sub>HTML</sub>
-- [**patta-plinko**](https://github.com/shineyrbl-byte/patta-plinko): One small ball, seventy-eight nails, and no skill whatsoever. · <sub>HTML</sub>
-- [**bhukamp-tower**](https://github.com/shineyrbl-byte/bhukamp-tower): You build it. The ground has other plans. · <sub>HTML</sub>
-- [**nau-ka-go**](https://github.com/shineyrbl-byte/nau-ka-go): Nine lines, two bowls of stones, and four thousand years of “just one more game”. · <sub>HTML</sub>
-- [**ret-ki-duniya**](https://github.com/shineyrbl-byte/ret-ki-duniya): A small box, some sand, and the power to ruin everything. · <sub>HTML</sub>
+- [**spelling-shehad**](https://github.com/shineyrbl-byte/spelling-shehad): Listen, spell, and beat the bee from the other school. · <sub>HTML</sub>
+- [**ghoda-race**](https://github.com/shineyrbl-byte/ghoda-race): Six horses, eight races, and a very honest man with a hat. · <sub>HTML</sub>
+- [**khidki-baarish**](https://github.com/shineyrbl-byte/khidki-baarish): It is raining outside. You are inside. That is the whole game. · <sub>HTML</sub>
+- [**fidget-daraaz**](https://github.com/shineyrbl-byte/fidget-daraaz): A drawer full of small things that go click. · <sub>HTML</sub>
+- [**lighthouse-raat**](https://github.com/shineyrbl-byte/lighthouse-raat): Five nights, one lamp, and small boats that trust you. · <sub>HTML</sub>
+- [**beat-boxer**](https://github.com/shineyrbl-byte/beat-boxer): Boom, kaa, tss, pop. The band is in your mouth. · <sub>HTML</sub>
+- [**rickshaw-drift**](https://github.com/shineyrbl-byte/rickshaw-drift): Three wheels, a wet road, and a passenger who is late for a wedding. · <sub>HTML</sub>
+- [**zen-aangan**](https://github.com/shineyrbl-byte/zen-aangan): A yard full of sand, a rake, and nobody who wants anything from you. · <sub>HTML</sub>
+- [**kumhar**](https://github.com/shineyrbl-byte/kumhar): A turning wheel, a lump of clay, and a customer who wants “something like that one”. · <sub>HTML</sub>
+- [**jungle-balance**](https://github.com/shineyrbl-byte/jungle-balance): Grass, deer, wild dogs, tigers, and one person with a budget. · <sub>HTML</sub>
+- [**backgammon-baithak**](https://github.com/shineyrbl-byte/backgammon-baithak): Fifteen stones, two dice, and Grandfather, who “never has luck”. · <sub>HTML</sub>
+- [**neelami-xi**](https://github.com/shineyrbl-byte/neelami-xi): A cricket auction. A hundred crore, six empty places, and three teams with strange names. · <sub>HTML</sub>
+- [**nariyal-bowling**](https://github.com/shineyrbl-byte/nariyal-bowling): A coconut is not a ball. It has a heavy side, and an opinion. · <sub>HTML</sub>
+- [**circuit-shala**](https://github.com/shineyrbl-byte/circuit-shala): Batteries, bulbs and switches. Nobody gets a shock, except the teacher. · <sub>HTML</sub>
+- [**kabootar-vs-laddoo**](https://github.com/shineyrbl-byte/kabootar-vs-laddoo): Twelve laddoos on the terrace. The whole sky has heard about it. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 398 contributions · 185 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 415 contributions · 202 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
