@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/trivia-night">trivia-night</a>: Ten questions, one clock, and a friend who types “obviously” after every answer.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,11 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**trivia-night**](https://github.com/shineyrbl-byte/trivia-night): Ten questions, one clock, and a friend who types “obviously” after every answer. · <sub>HTML</sub>
+- [**drawing-guess**](https://github.com/shineyrbl-byte/drawing-guess): One friend draws a pressure cooker. Everybody else sees a rocket. · <sub>HTML</sub>
+- [**one-phone-party**](https://github.com/shineyrbl-byte/one-phone-party): Seven games, one phone, and everybody in the room. No internet and no excuses. · <sub>HTML</sub>
+- [**compiler-quest**](https://github.com/shineyrbl-byte/compiler-quest): How does a computer read what you write? With scissors, a tree, and a pile of plates. · <sub>HTML</sub>
+- [**ai-maze**](https://github.com/shineyrbl-byte/ai-maze): A robot with an empty head, a hungry stomach and three dials that you control. · <sub>HTML</sub>
 - [**physics-lab**](https://github.com/shineyrbl-byte/physics-lab): Ten benches, some sliders, and a cow that believes in you. · <sub>HTML</sub>
 - [**raga-maker**](https://github.com/shineyrbl-byte/raga-maker): Draw a line in the air. It comes back as a raga. · <sub>HTML</sub>
 - [**roulette-mela**](https://github.com/shineyrbl-byte/roulette-mela): A small wheel, eight nights at the fair, and a very suspicious bag of charms. · <sub>HTML</sub>
@@ -175,11 +180,6 @@ flowchart TD
 - [**court-piece**](https://github.com/shineyrbl-byte/court-piece): Two against two, one trump, and a partner who will talk about this hand for years. · <sub>HTML</sub>
 - [**election-season**](https://github.com/shineyrbl-byte/election-season): Ten days, six lanes, two rivals and one very long memory: the colony’s. · <sub>HTML</sub>
 - [**exam-leak**](https://github.com/shineyrbl-byte/exam-leak): Somebody leaked the paper. You have everybody’s phone. Find the two messages that cannot both be true. · <sub>JavaScript</sub>
-- [**mehendi-designer**](https://github.com/shineyrbl-byte/mehendi-designer): One hand, one cone of mehendi, and nobody to tell you to sit still. · <sub>HTML</sub>
-- [**pixel-kolam**](https://github.com/shineyrbl-byte/pixel-kolam): One white line walks around every dot and comes back home. Can you make it one line? · <sub>HTML</sub>
-- [**maths-machli**](https://github.com/shineyrbl-byte/maths-machli): You are a hungry fish who is very strict about numbers. · <sub>HTML</sub>
-- [**memory-mandir**](https://github.com/shineyrbl-byte/memory-mandir): The bells sing. You sing back, but the priest keeps changing the rules. · <sub>HTML</sub>
-- [**ashta-chamma**](https://github.com/shineyrbl-byte/ashta-chamma): An old Indian board game: twenty-five squares, four shells, and no mercy for grandparents. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 331 contributions · 124 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 337 contributions · 129 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
