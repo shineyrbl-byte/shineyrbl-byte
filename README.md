@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/reversi-raja">reversi-raja</a>: A game of friendship. For two minutes. Then it is war.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/reaction-lab">reaction-lab</a>: Five small experiments. The mouse has already gone home.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**reaction-lab**](https://github.com/shineyrbl-byte/reaction-lab): Five small experiments. The mouse has already gone home. · <sub>HTML</sub>
+- [**raasta-arena**](https://github.com/shineyrbl-byte/raasta-arena): Four people look for the same samosa shop. You decide where the walls are. · <sub>HTML</sub>
+- [**dhaba-draughts**](https://github.com/shineyrbl-byte/dhaba-draughts): Bottle caps, a greasy board, and a cook who never loses. · <sub>HTML</sub>
+- [**mahjong-mandir**](https://github.com/shineyrbl-byte/mahjong-mandir): An old temple of tiles. Take it apart very, very politely. · <sub>HTML</sub>
+- [**laser-locker**](https://github.com/shineyrbl-byte/laser-locker): The treasure is behind the light. The light is behind the mirrors. · <sub>HTML</sub>
+- [**teerandaaz**](https://github.com/shineyrbl-byte/teerandaaz): A bow, some wind, and a mango that has done nothing wrong. · <sub>HTML</sub>
+- [**akela-patience**](https://github.com/shineyrbl-byte/akela-patience): A card game for one person, one cup of tea and one long afternoon. · <sub>HTML</sub>
+- [**regex-dungeon**](https://github.com/shineyrbl-byte/regex-dungeon): Twelve doors. Twelve guards. One very strange language. · <sub>HTML</sub>
+- [**uljhan**](https://github.com/shineyrbl-byte/uljhan): You put them in your pocket for eleven seconds. Only eleven. · <sub>HTML</sub>
+- [**sudoku-sabha**](https://github.com/shineyrbl-byte/sudoku-sabha): Nine ministers. Nine rows. Nobody wants to sit next to himself. · <sub>HTML</sub>
 - [**reversi-raja**](https://github.com/shineyrbl-byte/reversi-raja): A game of friendship. For two minutes. Then it is war. · <sub>HTML</sub>
 - [**fractal-explorer**](https://github.com/shineyrbl-byte/fractal-explorer): One line of maths. Infinite coast. No map, no hotel. · <sub>HTML</sub>
 - [**bubble-wrap**](https://github.com/shineyrbl-byte/bubble-wrap): The parcel is not important. · <sub>HTML</sub>
 - [**gobar-sweeper**](https://github.com/shineyrbl-byte/gobar-sweeper): A beautiful green field. New white shoes. What could go wrong? · <sub>HTML</sub>
 - [**sorting-race**](https://github.com/shineyrbl-byte/sorting-race): Six ways to put things in order, on one race track. · <sub>HTML</sub>
-- [**kancha**](https://github.com/shineyrbl-byte/kancha): Glass marbles, one circle in the dust, and the honour of the whole lane. · <sub>HTML</sub>
-- [**shabd-seedhi**](https://github.com/shineyrbl-byte/shabd-seedhi): From COLD to WARM, one letter at a time. · <sub>HTML</sub>
-- [**mithai-2048**](https://github.com/shineyrbl-byte/mithai-2048): Push two sweets together and you get a better sweet. · <sub>HTML</sub>
-- [**tota-toli**](https://github.com/shineyrbl-byte/tota-toli): Eighty parrots. Three simple rules. One very big lunch. · <sub>HTML</sub>
-- [**tambola-night**](https://github.com/shineyrbl-byte/tambola-night): Sharma Uncle calls the numbers. · <sub>HTML</sub>
-- [**sql-detective**](https://github.com/shineyrbl-byte/sql-detective): The criminals are clever. But they are all in a table. · <sub>HTML</sub>
-- [**dahi-handi**](https://github.com/shineyrbl-byte/dahi-handi): Stand on your uncle. Break the pot. Do not look down. · <sub>HTML</sub>
-- [**sokoban-godown**](https://github.com/shineyrbl-byte/sokoban-godown): A small storeroom, heavy sacks, and a boss who says “just push it”. · <sub>JavaScript</sub>
-- [**sharbat-sort**](https://github.com/shineyrbl-byte/sharbat-sort): Somebody has mixed all the sharbats. The guests are at the door. · <sub>HTML</sub>
-- [**packet-dakiya**](https://github.com/shineyrbl-byte/packet-dakiya): The postman of the internet. Rain, diggers, and one million cat photos. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 366 contributions · 155 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 376 contributions · 165 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
