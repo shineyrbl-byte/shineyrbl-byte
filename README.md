@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/git-bhool-bhulaiyaa">git-bhool-bhulaiyaa</a>: An old haveli, ten locked doors, and the only key is version control.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/wedding-photographer">wedding-photographer</a>: Forty relatives. Three photos. Nobody is looking at the camera.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,10 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**wedding-photographer**](https://github.com/shineyrbl-byte/wedding-photographer): Forty relatives. Three photos. Nobody is looking at the camera. · <sub>HTML</sub>
+- [**baarish-run**](https://github.com/shineyrbl-byte/baarish-run): The street is a river. Your chappals can swim, you cannot. · <sub>HTML</sub>
+- [**orbit-architect**](https://github.com/shineyrbl-byte/orbit-architect): Falling is easy. Falling and missing the planet every time is an orbit. · <sub>HTML</sub>
+- [**kirana-rush**](https://github.com/shineyrbl-byte/kirana-rush): Everybody wants credit, nobody has change, and the shop is three feet wide. · <sub>HTML</sub>
 - [**sabzi-ninja**](https://github.com/shineyrbl-byte/sabzi-ninja): The vegetables are flying. Somebody has to cook. · <sub>HTML</sub>
 - [**git-bhool-bhulaiyaa**](https://github.com/shineyrbl-byte/git-bhool-bhulaiyaa): An old haveli, ten locked doors, and the only key is version control. · <sub>HTML</sub>
 - [**evolution-tank**](https://github.com/shineyrbl-byte/evolution-tank): You may not touch the fish. You may only make their life difficult. · <sub>HTML</sub>
@@ -176,10 +180,6 @@ flowchart TD
 - [**ai-maze**](https://github.com/shineyrbl-byte/ai-maze): A robot with an empty head, a hungry stomach and three dials that you control. · <sub>HTML</sub>
 - [**physics-lab**](https://github.com/shineyrbl-byte/physics-lab): Ten benches, some sliders, and a cow that believes in you. · <sub>HTML</sub>
 - [**raga-maker**](https://github.com/shineyrbl-byte/raga-maker): Draw a line in the air. It comes back as a raga. · <sub>HTML</sub>
-- [**roulette-mela**](https://github.com/shineyrbl-byte/roulette-mela): A small wheel, eight nights at the fair, and a very suspicious bag of charms. · <sub>HTML</sub>
-- [**shatranj-variants**](https://github.com/shineyrbl-byte/shatranj-variants): Five kinds of chess that your uncle has never beaten anybody at. · <sub>HTML</sub>
-- [**ias-for-a-day**](https://github.com/shineyrbl-byte/ias-for-a-day): One desk, nine hours, and a goat under arrest. · <sub>HTML</sub>
-- [**map-guess**](https://github.com/shineyrbl-byte/map-guess): Where is Itanagar? You have eight cities and one pin. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 344 contributions · 133 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 348 contributions · 137 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
