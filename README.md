@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mehendi-designer">mehendi-designer</a>: One hand, one cone of mehendi, and nobody to tell you to sit still.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/physics-lab">physics-lab</a>: Ten benches, some sliders, and a cow that believes in you.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**physics-lab**](https://github.com/shineyrbl-byte/physics-lab): Ten benches, some sliders, and a cow that believes in you. · <sub>HTML</sub>
+- [**raga-maker**](https://github.com/shineyrbl-byte/raga-maker): Draw a line in the air. It comes back as a raga. · <sub>HTML</sub>
+- [**roulette-mela**](https://github.com/shineyrbl-byte/roulette-mela): A small wheel, eight nights at the fair, and a very suspicious bag of charms. · <sub>HTML</sub>
+- [**shatranj-variants**](https://github.com/shineyrbl-byte/shatranj-variants): Five kinds of chess that your uncle has never beaten anybody at. · <sub>HTML</sub>
+- [**ias-for-a-day**](https://github.com/shineyrbl-byte/ias-for-a-day): One desk, nine hours, and a goat under arrest. · <sub>HTML</sub>
+- [**map-guess**](https://github.com/shineyrbl-byte/map-guess): Where is Itanagar? You have eight cities and one pin. · <sub>HTML</sub>
+- [**dumb-emoji**](https://github.com/shineyrbl-byte/dumb-emoji): Dumb charades, but the actor is five small yellow pictures. · <sub>HTML</sub>
+- [**court-piece**](https://github.com/shineyrbl-byte/court-piece): Two against two, one trump, and a partner who will talk about this hand for years. · <sub>HTML</sub>
+- [**election-season**](https://github.com/shineyrbl-byte/election-season): Ten days, six lanes, two rivals and one very long memory: the colony’s. · <sub>HTML</sub>
+- [**exam-leak**](https://github.com/shineyrbl-byte/exam-leak): Somebody leaked the paper. You have everybody’s phone. Find the two messages that cannot both be true. · <sub>JavaScript</sub>
 - [**mehendi-designer**](https://github.com/shineyrbl-byte/mehendi-designer): One hand, one cone of mehendi, and nobody to tell you to sit still. · <sub>HTML</sub>
 - [**pixel-kolam**](https://github.com/shineyrbl-byte/pixel-kolam): One white line walks around every dot and comes back home. Can you make it one line? · <sub>HTML</sub>
 - [**maths-machli**](https://github.com/shineyrbl-byte/maths-machli): You are a hungry fish who is very strict about numbers. · <sub>HTML</sub>
 - [**memory-mandir**](https://github.com/shineyrbl-byte/memory-mandir): The bells sing. You sing back, but the priest keeps changing the rules. · <sub>HTML</sub>
 - [**ashta-chamma**](https://github.com/shineyrbl-byte/ashta-chamma): An old Indian board game: twenty-five squares, four shells, and no mercy for grandparents. · <sub>HTML</sub>
-- [**slot-lab**](https://github.com/shineyrbl-byte/slot-lab): A slot machine with the lid off. Change the numbers and see why the house wins. · <sub>HTML</sub>
-- [**bluff-dice**](https://github.com/shineyrbl-byte/bluff-dice): Everybody hides five dice. Say how many there are in total, or call somebody a liar. · <sub>HTML</sub>
-- [**mandi-trader**](https://github.com/shineyrbl-byte/mandi-trader): One old truck, five markets and thirty days. Buy cheap, sell dear, avoid the goats. · <sub>HTML</sub>
-- [**saree-fold**](https://github.com/shineyrbl-byte/saree-fold): Fold the saree until it looks like the one in the shop window. Aunty is watching. · <sub>HTML</sub>
-- [**water-tanker**](https://github.com/shineyrbl-byte/water-tanker): The tanker comes once a week, and the pipes were joined by somebody with their eyes closed. · <sub>HTML</sub>
-- [**tiny-planet**](https://github.com/shineyrbl-byte/tiny-planet): A planet so small that you can walk around it before your chai gets cold. · <sub>HTML</sub>
-- [**typing-dhaba**](https://github.com/shineyrbl-byte/typing-dhaba): Hungry truck drivers shout. Type their orders before they drive away. · <sub>HTML</sub>
-- [**satte-pe-satta**](https://github.com/shineyrbl-byte/satte-pe-satta): The seven of hearts opens, and everybody hides the card you need. · <sub>HTML</sub>
-- [**chai-empire**](https://github.com/shineyrbl-byte/chai-empire): Start with one kettle. Finish on the moon. · <sub>HTML</sub>
-- [**ulta-pulta**](https://github.com/shineyrbl-byte/ulta-pulta): A house where gravity is only an opinion. Tilt it, find the key, get to the door. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 319 contributions · 114 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 329 contributions · 124 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
