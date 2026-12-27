@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/trivia-night">trivia-night</a>: Ten questions, one clock, and a friend who types “obviously” after every answer.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/git-bhool-bhulaiyaa">git-bhool-bhulaiyaa</a>: An old haveli, ten locked doors, and the only key is version control.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,10 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**sabzi-ninja**](https://github.com/shineyrbl-byte/sabzi-ninja): The vegetables are flying. Somebody has to cook. · <sub>HTML</sub>
+- [**git-bhool-bhulaiyaa**](https://github.com/shineyrbl-byte/git-bhool-bhulaiyaa): An old haveli, ten locked doors, and the only key is version control. · <sub>HTML</sub>
+- [**evolution-tank**](https://github.com/shineyrbl-byte/evolution-tank): You may not touch the fish. You may only make their life difficult. · <sub>HTML</sub>
+- [**neural-doodle**](https://github.com/shineyrbl-byte/neural-doodle): Teach a very small brain to read your very bad drawings. · <sub>HTML</sub>
 - [**trivia-night**](https://github.com/shineyrbl-byte/trivia-night): Ten questions, one clock, and a friend who types “obviously” after every answer. · <sub>HTML</sub>
 - [**drawing-guess**](https://github.com/shineyrbl-byte/drawing-guess): One friend draws a pressure cooker. Everybody else sees a rocket. · <sub>HTML</sub>
 - [**one-phone-party**](https://github.com/shineyrbl-byte/one-phone-party): Seven games, one phone, and everybody in the room. No internet and no excuses. · <sub>HTML</sub>
@@ -176,10 +180,6 @@ flowchart TD
 - [**shatranj-variants**](https://github.com/shineyrbl-byte/shatranj-variants): Five kinds of chess that your uncle has never beaten anybody at. · <sub>HTML</sub>
 - [**ias-for-a-day**](https://github.com/shineyrbl-byte/ias-for-a-day): One desk, nine hours, and a goat under arrest. · <sub>HTML</sub>
 - [**map-guess**](https://github.com/shineyrbl-byte/map-guess): Where is Itanagar? You have eight cities and one pin. · <sub>HTML</sub>
-- [**dumb-emoji**](https://github.com/shineyrbl-byte/dumb-emoji): Dumb charades, but the actor is five small yellow pictures. · <sub>HTML</sub>
-- [**court-piece**](https://github.com/shineyrbl-byte/court-piece): Two against two, one trump, and a partner who will talk about this hand for years. · <sub>HTML</sub>
-- [**election-season**](https://github.com/shineyrbl-byte/election-season): Ten days, six lanes, two rivals and one very long memory: the colony’s. · <sub>HTML</sub>
-- [**exam-leak**](https://github.com/shineyrbl-byte/exam-leak): Somebody leaked the paper. You have everybody’s phone. Find the two messages that cannot both be true. · <sub>JavaScript</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 339 contributions · 129 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 344 contributions · 133 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
