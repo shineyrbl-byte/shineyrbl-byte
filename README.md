@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/wedding-photographer">wedding-photographer</a>: Forty relatives. Three photos. Nobody is looking at the camera.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/sql-detective">sql-detective</a>: The criminals are clever. But they are all in a table.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,14 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**sql-detective**](https://github.com/shineyrbl-byte/sql-detective): The criminals are clever. But they are all in a table. · <sub>HTML</sub>
+- [**dahi-handi**](https://github.com/shineyrbl-byte/dahi-handi): Stand on your uncle. Break the pot. Do not look down. · <sub>HTML</sub>
+- [**sokoban-godown**](https://github.com/shineyrbl-byte/sokoban-godown): A small storeroom, heavy sacks, and a boss who says “just push it”. · <sub>JavaScript</sub>
+- [**sharbat-sort**](https://github.com/shineyrbl-byte/sharbat-sort): Somebody has mixed all the sharbats. The guests are at the door. · <sub>HTML</sub>
+- [**packet-dakiya**](https://github.com/shineyrbl-byte/packet-dakiya): The postman of the internet. Rain, diggers, and one million cat photos. · <sub>HTML</sub>
+- [**mumbai-metro**](https://github.com/shineyrbl-byte/mumbai-metro): Draw the lines. The city will do the rest, mostly against you. · <sub>HTML</sub>
+- [**remote-war**](https://github.com/shineyrbl-byte/remote-war): One sofa. One television. One remote. No mercy. · <sub>HTML</sub>
+- [**jhoola**](https://github.com/shineyrbl-byte/jhoola): How high can you swing? And more important: where will you land? · <sub>HTML</sub>
 - [**wedding-photographer**](https://github.com/shineyrbl-byte/wedding-photographer): Forty relatives. Three photos. Nobody is looking at the camera. · <sub>HTML</sub>
 - [**baarish-run**](https://github.com/shineyrbl-byte/baarish-run): The street is a river. Your chappals can swim, you cannot. · <sub>HTML</sub>
 - [**orbit-architect**](https://github.com/shineyrbl-byte/orbit-architect): Falling is easy. Falling and missing the planet every time is an orbit. · <sub>HTML</sub>
@@ -172,14 +180,6 @@ flowchart TD
 - [**sabzi-ninja**](https://github.com/shineyrbl-byte/sabzi-ninja): The vegetables are flying. Somebody has to cook. · <sub>HTML</sub>
 - [**git-bhool-bhulaiyaa**](https://github.com/shineyrbl-byte/git-bhool-bhulaiyaa): An old haveli, ten locked doors, and the only key is version control. · <sub>HTML</sub>
 - [**evolution-tank**](https://github.com/shineyrbl-byte/evolution-tank): You may not touch the fish. You may only make their life difficult. · <sub>HTML</sub>
-- [**neural-doodle**](https://github.com/shineyrbl-byte/neural-doodle): Teach a very small brain to read your very bad drawings. · <sub>HTML</sub>
-- [**trivia-night**](https://github.com/shineyrbl-byte/trivia-night): Ten questions, one clock, and a friend who types “obviously” after every answer. · <sub>HTML</sub>
-- [**drawing-guess**](https://github.com/shineyrbl-byte/drawing-guess): One friend draws a pressure cooker. Everybody else sees a rocket. · <sub>HTML</sub>
-- [**one-phone-party**](https://github.com/shineyrbl-byte/one-phone-party): Seven games, one phone, and everybody in the room. No internet and no excuses. · <sub>HTML</sub>
-- [**compiler-quest**](https://github.com/shineyrbl-byte/compiler-quest): How does a computer read what you write? With scissors, a tree, and a pile of plates. · <sub>HTML</sub>
-- [**ai-maze**](https://github.com/shineyrbl-byte/ai-maze): A robot with an empty head, a hungry stomach and three dials that you control. · <sub>HTML</sub>
-- [**physics-lab**](https://github.com/shineyrbl-byte/physics-lab): Ten benches, some sliders, and a cow that believes in you. · <sub>HTML</sub>
-- [**raga-maker**](https://github.com/shineyrbl-byte/raga-maker): Draw a line in the air. It comes back as a raga. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 348 contributions · 137 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 356 contributions · 145 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
