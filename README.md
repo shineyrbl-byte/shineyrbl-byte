@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/spelling-shehad">spelling-shehad</a>: Listen, spell, and beat the bee from the other school.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/rickshaw-drift">rickshaw-drift</a>: Three wheels, a wet road, and a passenger who is late for a wedding.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 415 contributions · 202 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 417 contributions · 202 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
