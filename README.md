@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/rickshaw-drift">rickshaw-drift</a>: Three wheels, a wet road, and a passenger who is late for a wedding.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hawaldar-chowk">hawaldar-chowk</a>: No traffic light today. Only you, and your two hands.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**spelling-shehad**](https://github.com/shineyrbl-byte/spelling-shehad): Listen, spell, and beat the bee from the other school. · <sub>HTML</sub>
-- [**ghoda-race**](https://github.com/shineyrbl-byte/ghoda-race): Six horses, eight races, and a very honest man with a hat. · <sub>HTML</sub>
-- [**khidki-baarish**](https://github.com/shineyrbl-byte/khidki-baarish): It is raining outside. You are inside. That is the whole game. · <sub>HTML</sub>
-- [**fidget-daraaz**](https://github.com/shineyrbl-byte/fidget-daraaz): A drawer full of small things that go click. · <sub>HTML</sub>
-- [**lighthouse-raat**](https://github.com/shineyrbl-byte/lighthouse-raat): Five nights, one lamp, and small boats that trust you. · <sub>HTML</sub>
-- [**beat-boxer**](https://github.com/shineyrbl-byte/beat-boxer): Boom, kaa, tss, pop. The band is in your mouth. · <sub>HTML</sub>
-- [**rickshaw-drift**](https://github.com/shineyrbl-byte/rickshaw-drift): Three wheels, a wet road, and a passenger who is late for a wedding. · <sub>HTML</sub>
-- [**zen-aangan**](https://github.com/shineyrbl-byte/zen-aangan): A yard full of sand, a rake, and nobody who wants anything from you. · <sub>HTML</sub>
-- [**kumhar**](https://github.com/shineyrbl-byte/kumhar): A turning wheel, a lump of clay, and a customer who wants “something like that one”. · <sub>HTML</sub>
-- [**jungle-balance**](https://github.com/shineyrbl-byte/jungle-balance): Grass, deer, wild dogs, tigers, and one person with a budget. · <sub>HTML</sub>
-- [**backgammon-baithak**](https://github.com/shineyrbl-byte/backgammon-baithak): Fifteen stones, two dice, and Grandfather, who “never has luck”. · <sub>HTML</sub>
-- [**neelami-xi**](https://github.com/shineyrbl-byte/neelami-xi): A cricket auction. A hundred crore, six empty places, and three teams with strange names. · <sub>HTML</sub>
-- [**nariyal-bowling**](https://github.com/shineyrbl-byte/nariyal-bowling): A coconut is not a ball. It has a heavy side, and an opinion. · <sub>HTML</sub>
-- [**circuit-shala**](https://github.com/shineyrbl-byte/circuit-shala): Batteries, bulbs and switches. Nobody gets a shock, except the teacher. · <sub>HTML</sub>
-- [**kabootar-vs-laddoo**](https://github.com/shineyrbl-byte/kabootar-vs-laddoo): Twelve laddoos on the terrace. The whole sky has heard about it. · <sub>HTML</sub>
+- [**hawaldar-chowk**](https://github.com/shineyrbl-byte/hawaldar-chowk): No traffic light today. Only you, and your two hands. · <sub>HTML</sub>
+- [**dak-babu**](https://github.com/shineyrbl-byte/dak-babu): Letters, parcels, and one that says meow. · <sub>HTML</sub>
+- [**punto-banco-mela**](https://github.com/shineyrbl-byte/punto-banco-mela): Baccarat with pretend points: Ram against Shyam, and nobody has to think. · <sub>HTML</sub>
+- [**patang-dhyaan**](https://github.com/shineyrbl-byte/patang-dhyaan): A kite that breathes with you. · <sub>HTML</sub>
+- [**moonga-reef**](https://github.com/shineyrbl-byte/moonga-reef): A coral reef that is yours for two years. · <sub>HTML</sub>
+- [**shabd-jaal**](https://github.com/shineyrbl-byte/shabd-jaal): A small crossword with silly clues, new every time. · <sub>HTML</sub>
+- [**nariyal-pakdo**](https://github.com/shineyrbl-byte/nariyal-pakdo): Three monkeys, one basket, and a lot of gravity. · <sub>HTML</sub>
+- [**truck-kala**](https://github.com/shineyrbl-byte/truck-kala): Paint the back of a truck. Quiet colours are not allowed. · <sub>HTML</sub>
+- [**chhat-chhalaang**](https://github.com/shineyrbl-byte/chhat-chhalaang): Run over the roofs. The kite is free, and so are you. · <sub>HTML</sub>
+- [**free-kick-mohalla**](https://github.com/shineyrbl-byte/free-kick-mohalla): A ball that curves, a wall of cousins, and a goalkeeper in slippers. · <sub>HTML</sub>
+- [**lagori-seven**](https://github.com/shineyrbl-byte/lagori-seven): Seven flat stones, one ball, and everybody runs. · <sub>HTML</sub>
+- [**escalator-panic**](https://github.com/shineyrbl-byte/escalator-panic): Your phone is upstairs. All the stairs go down. · <sub>HTML</sub>
+- [**domino-dhadaam**](https://github.com/shineyrbl-byte/domino-dhadaam): Two hours of work, four seconds of joy. · <sub>HTML</sub>
+- [**lattu-dangal**](https://github.com/shineyrbl-byte/lattu-dangal): Two spinning tops, one bowl, and no mercy. · <sub>HTML</sub>
+- [**suitcase-shaadi**](https://github.com/shineyrbl-byte/suitcase-shaadi): It must all fit. It did on the way here. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 417 contributions · 202 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 434 contributions · 219 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
