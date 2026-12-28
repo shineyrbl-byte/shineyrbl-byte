@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/hawaldar-chowk">hawaldar-chowk</a>: No traffic light today. Only you, and your two hands.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/raat-ki-duty">raat-ki-duty</a>: One doctor, one night, and a man with hiccups.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
-- [**hawaldar-chowk**](https://github.com/shineyrbl-byte/hawaldar-chowk): No traffic light today. Only you, and your two hands. · <sub>HTML</sub>
-- [**dak-babu**](https://github.com/shineyrbl-byte/dak-babu): Letters, parcels, and one that says meow. · <sub>HTML</sub>
-- [**punto-banco-mela**](https://github.com/shineyrbl-byte/punto-banco-mela): Baccarat with pretend points: Ram against Shyam, and nobody has to think. · <sub>HTML</sub>
-- [**patang-dhyaan**](https://github.com/shineyrbl-byte/patang-dhyaan): A kite that breathes with you. · <sub>HTML</sub>
-- [**moonga-reef**](https://github.com/shineyrbl-byte/moonga-reef): A coral reef that is yours for two years. · <sub>HTML</sub>
-- [**shabd-jaal**](https://github.com/shineyrbl-byte/shabd-jaal): A small crossword with silly clues, new every time. · <sub>HTML</sub>
-- [**nariyal-pakdo**](https://github.com/shineyrbl-byte/nariyal-pakdo): Three monkeys, one basket, and a lot of gravity. · <sub>HTML</sub>
-- [**truck-kala**](https://github.com/shineyrbl-byte/truck-kala): Paint the back of a truck. Quiet colours are not allowed. · <sub>HTML</sub>
-- [**chhat-chhalaang**](https://github.com/shineyrbl-byte/chhat-chhalaang): Run over the roofs. The kite is free, and so are you. · <sub>HTML</sub>
-- [**free-kick-mohalla**](https://github.com/shineyrbl-byte/free-kick-mohalla): A ball that curves, a wall of cousins, and a goalkeeper in slippers. · <sub>HTML</sub>
-- [**lagori-seven**](https://github.com/shineyrbl-byte/lagori-seven): Seven flat stones, one ball, and everybody runs. · <sub>HTML</sub>
-- [**escalator-panic**](https://github.com/shineyrbl-byte/escalator-panic): Your phone is upstairs. All the stairs go down. · <sub>HTML</sub>
-- [**domino-dhadaam**](https://github.com/shineyrbl-byte/domino-dhadaam): Two hours of work, four seconds of joy. · <sub>HTML</sub>
-- [**lattu-dangal**](https://github.com/shineyrbl-byte/lattu-dangal): Two spinning tops, one bowl, and no mercy. · <sub>HTML</sub>
-- [**suitcase-shaadi**](https://github.com/shineyrbl-byte/suitcase-shaadi): It must all fit. It did on the way here. · <sub>HTML</sub>
+- [**raat-ki-duty**](https://github.com/shineyrbl-byte/raat-ki-duty): One doctor, one night, and a man with hiccups. · <sub>HTML</sub>
+- [**chhaya-katha**](https://github.com/shineyrbl-byte/chhaya-katha): A lamp, a white cloth, and two sticks. · <sub>HTML</sub>
+- [**tukbandi**](https://github.com/shineyrbl-byte/tukbandi): A rhyme battle against a pressure cooker. · <sub>HTML</sub>
+- [**madhubani-ghar**](https://github.com/shineyrbl-byte/madhubani-ghar): No empty place, says the old teacher. · <sub>HTML</sub>
+- [**kanche-machine**](https://github.com/shineyrbl-byte/kanche-machine): Five marbles, some planks, one bucket. · <sub>HTML</sub>
+- [**startup-sapna**](https://github.com/shineyrbl-byte/startup-sapna): Twenty-four months. One idea. A cow with equity. · <sub>HTML</sub>
+- [**tyre-daud**](https://github.com/shineyrbl-byte/tyre-daud): One old tyre, one stick, and a cow in the way. · <sub>HTML</sub>
+- [**baarish-surfing**](https://github.com/shineyrbl-byte/baarish-surfing): The street is a river. The door is a surfboard. · <sub>HTML</sub>
+- [**masala-raasta**](https://github.com/shineyrbl-byte/masala-raasta): One ship, sixty days, and an uncle who wants his money. · <sub>HTML</sub>
+- [**hotel-reception**](https://github.com/shineyrbl-byte/hotel-reception): Everybody has a wish. No room has everything. · <sub>HTML</sub>
+- [**bridge-baithak**](https://github.com/shineyrbl-byte/bridge-baithak): Make a promise. Then take the tricks. · <sub>HTML</sub>
+- [**mausam-maker**](https://github.com/shineyrbl-byte/mausam-maker): Sun, cold and wind: make it rain in the right place. · <sub>HTML</sub>
+- [**kho-kho-maidan**](https://github.com/shineyrbl-byte/kho-kho-maidan): Run, tap a friend, shout “kho!”. · <sub>HTML</sub>
+- [**kursi-race**](https://github.com/shineyrbl-byte/kursi-race): An office chair, a cup of chai, a long corridor. · <sub>HTML</sub>
+- [**radio-1975**](https://github.com/shineyrbl-byte/radio-1975): Turn the knob. Somebody answers, from fifty years ago. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 434 contributions · 219 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 451 contributions · 236 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
