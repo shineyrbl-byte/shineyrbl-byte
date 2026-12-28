@@ -18,7 +18,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/assets/typing-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/assets/typing-light.svg"/>
-    <img src="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/assets/typing-dark.svg" alt="C++ backend and systems programmer · 20+ hackathon builds in two months · From TCP servers to quantum compilers · Still learning. Still shipping."/>
+    <img src="https://raw.githubusercontent.com/shineyrbl-byte/shineyrbl-byte/main/assets/typing-dark.svg" alt="C++ backend and systems programmer · From TCP servers to quantum compilers · Still learning. Still shipping."/>
   </picture>
 </p>
 
