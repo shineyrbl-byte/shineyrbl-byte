@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/raja-mantri">raja-mantri</a>: The chit game from childhood, on everyone’s own phone.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,21 +165,21 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**cpu-builder**](https://github.com/shineyrbl-byte/cpu-builder): Inside every computer sits a very fast and very stupid clerk. Be that clerk. · <sub>HTML</sub>
+- [**ray-tracer-toy**](https://github.com/shineyrbl-byte/ray-tracer-toy): Glass balls, mirrors, and light that takes the long way. · <sub>HTML</sub>
+- [**pachisi-chaupar**](https://github.com/shineyrbl-byte/pachisi-chaupar): The old game with cowrie shells. Emperors played it with people as pieces. · <sub>HTML</sub>
+- [**pixel-animator**](https://github.com/shineyrbl-byte/pixel-animator): Small squares, big feelings, and a GIF at the end. · <sub>HTML</sub>
+- [**library-chaos**](https://github.com/shineyrbl-byte/library-chaos): Put the books in order. Quietly. QUIETLY! · <sub>HTML</sub>
+- [**encryption-duel**](https://github.com/shineyrbl-byte/encryption-duel): You have a machine with secret wheels. So does the enemy. Send something silly. · <sub>HTML</sub>
+- [**zoo-keeper**](https://github.com/shineyrbl-byte/zoo-keeper): Somebody left the gate open. It was you. · <sub>HTML</sub>
+- [**airport-control**](https://github.com/shineyrbl-byte/airport-control): Twelve planes, one sky, and one pilot who asks where the toilet is. · <sub>HTML</sub>
+- [**aakhri-bus**](https://github.com/shineyrbl-byte/aakhri-bus): It is 11:40 at night, everybody is asleep, and there is a cow. · <sub>HTML</sub>
+- [**film-producer**](https://github.com/shineyrbl-byte/film-producer): Your money, their acting, and a cousin who wants a role. · <sub>HTML</sub>
+- [**shaadi-jasoos**](https://github.com/shineyrbl-byte/shaadi-jasoos): One guest at the wedding knows nobody. He is here for the paneer, and for the secret. · <sub>HTML</sub>
+- [**tapu-survival**](https://github.com/shineyrbl-byte/tapu-survival): You wanted a holiday without internet. Here you are. · <sub>HTML</sub>
 - [**raat-ki-duty**](https://github.com/shineyrbl-byte/raat-ki-duty): One doctor, one night, and a man with hiccups. · <sub>HTML</sub>
 - [**chhaya-katha**](https://github.com/shineyrbl-byte/chhaya-katha): A lamp, a white cloth, and two sticks. · <sub>HTML</sub>
 - [**tukbandi**](https://github.com/shineyrbl-byte/tukbandi): A rhyme battle against a pressure cooker. · <sub>HTML</sub>
-- [**madhubani-ghar**](https://github.com/shineyrbl-byte/madhubani-ghar): No empty place, says the old teacher. · <sub>HTML</sub>
-- [**kanche-machine**](https://github.com/shineyrbl-byte/kanche-machine): Five marbles, some planks, one bucket. · <sub>HTML</sub>
-- [**startup-sapna**](https://github.com/shineyrbl-byte/startup-sapna): Twenty-four months. One idea. A cow with equity. · <sub>HTML</sub>
-- [**tyre-daud**](https://github.com/shineyrbl-byte/tyre-daud): One old tyre, one stick, and a cow in the way. · <sub>HTML</sub>
-- [**baarish-surfing**](https://github.com/shineyrbl-byte/baarish-surfing): The street is a river. The door is a surfboard. · <sub>HTML</sub>
-- [**masala-raasta**](https://github.com/shineyrbl-byte/masala-raasta): One ship, sixty days, and an uncle who wants his money. · <sub>HTML</sub>
-- [**hotel-reception**](https://github.com/shineyrbl-byte/hotel-reception): Everybody has a wish. No room has everything. · <sub>HTML</sub>
-- [**bridge-baithak**](https://github.com/shineyrbl-byte/bridge-baithak): Make a promise. Then take the tricks. · <sub>HTML</sub>
-- [**mausam-maker**](https://github.com/shineyrbl-byte/mausam-maker): Sun, cold and wind: make it rain in the right place. · <sub>HTML</sub>
-- [**kho-kho-maidan**](https://github.com/shineyrbl-byte/kho-kho-maidan): Run, tap a friend, shout “kho!”. · <sub>HTML</sub>
-- [**kursi-race**](https://github.com/shineyrbl-byte/kursi-race): An office chair, a cup of chai, a long corridor. · <sub>HTML</sub>
-- [**radio-1975**](https://github.com/shineyrbl-byte/radio-1975): Turn the knob. Somebody answers, from fifty years ago. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 452 contributions · 236 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 465 contributions · 248 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
