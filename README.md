@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/raja-mantri">raja-mantri</a>: The chit game from childhood, on everyone’s own phone.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/pachisi-chaupar">pachisi-chaupar</a>: The old game with cowrie shells. Emperors played it with people as pieces.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -165,6 +165,11 @@ flowchart TD
 <summary><b>More recent builds</b> <sub>(auto-updated)</sub></summary>
 
 <!-- LATEST-REPOS:START -->
+- [**online-chess**](https://github.com/shineyrbl-byte/online-chess): Play a friend far away. Blame the internet for your queen. · <sub>HTML</sub>
+- [**mafia-night**](https://github.com/shineyrbl-byte/mafia-night): Trust nobody. Not even the robot. Mostly not the robot. · <sub>HTML</sub>
+- [**online-ludo**](https://github.com/shineyrbl-byte/online-ludo): The board is in the internet. The fights are in your family. · <sub>HTML</sub>
+- [**two-phone-pong**](https://github.com/shineyrbl-byte/two-phone-pong): The ball leaves your phone and comes out of theirs. · <sub>HTML</sub>
+- [**bluff-your-friends**](https://github.com/shineyrbl-byte/bluff-your-friends): The truth is strange. Your lies must be stranger. · <sub>HTML</sub>
 - [**cpu-builder**](https://github.com/shineyrbl-byte/cpu-builder): Inside every computer sits a very fast and very stupid clerk. Be that clerk. · <sub>HTML</sub>
 - [**ray-tracer-toy**](https://github.com/shineyrbl-byte/ray-tracer-toy): Glass balls, mirrors, and light that takes the long way. · <sub>HTML</sub>
 - [**pachisi-chaupar**](https://github.com/shineyrbl-byte/pachisi-chaupar): The old game with cowrie shells. Emperors played it with people as pieces. · <sub>HTML</sub>
@@ -175,11 +180,6 @@ flowchart TD
 - [**airport-control**](https://github.com/shineyrbl-byte/airport-control): Twelve planes, one sky, and one pilot who asks where the toilet is. · <sub>HTML</sub>
 - [**aakhri-bus**](https://github.com/shineyrbl-byte/aakhri-bus): It is 11:40 at night, everybody is asleep, and there is a cow. · <sub>HTML</sub>
 - [**film-producer**](https://github.com/shineyrbl-byte/film-producer): Your money, their acting, and a cousin who wants a role. · <sub>HTML</sub>
-- [**shaadi-jasoos**](https://github.com/shineyrbl-byte/shaadi-jasoos): One guest at the wedding knows nobody. He is here for the paneer, and for the secret. · <sub>HTML</sub>
-- [**tapu-survival**](https://github.com/shineyrbl-byte/tapu-survival): You wanted a holiday without internet. Here you are. · <sub>HTML</sub>
-- [**raat-ki-duty**](https://github.com/shineyrbl-byte/raat-ki-duty): One doctor, one night, and a man with hiccups. · <sub>HTML</sub>
-- [**chhaya-katha**](https://github.com/shineyrbl-byte/chhaya-katha): A lamp, a white cloth, and two sticks. · <sub>HTML</sub>
-- [**tukbandi**](https://github.com/shineyrbl-byte/tukbandi): A rhyme battle against a pressure cooker. · <sub>HTML</sub>
 <!-- LATEST-REPOS:END -->
 
 </details>
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 465 contributions · 248 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 492 contributions · 253 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
