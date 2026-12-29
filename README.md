@@ -28,7 +28,7 @@
 
 <!-- NOW-BUILDING:START -->
 <p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/pachisi-chaupar">pachisi-chaupar</a>: The old game with cowrie shells. Emperors played it with people as pieces.
+  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
 </p>
 <!-- NOW-BUILDING:END -->
 
@@ -201,7 +201,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 493 contributions · 253 repos · 0 PRs merged</p>
+<p align="center"><b>📅 December 2026 so far:</b> 494 contributions · 253 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
