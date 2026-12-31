@@ -26,12 +26,6 @@
   <a href="https://www.linkedin.com/in/avisha-srivastava-a7b78523a/"><img src="https://img.shields.io/badge/LinkedIn-Avisha%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<!-- NOW-BUILDING:START -->
-<p align="center">
-  🚧 <b>Now building:</b> <a href="https://github.com/shineyrbl-byte/mol-bhav">mol-bhav</a>: A voice haggling game built with Sarvam AI. Anything you say can and will be used against your wallet.
-</p>
-<!-- NOW-BUILDING:END -->
-
 ---
 
 ### `whoami`
