@@ -195,7 +195,7 @@ flowchart TD
 ### `github-stats`
 
 <!-- THIS-MONTH:START -->
-<p align="center"><b>📅 December 2026 so far:</b> 521 contributions · 253 repos · 0 PRs merged</p>
+<p align="center"><b>📅 January 2027 so far:</b> 0 contributions · 0 repos · 0 PRs merged</p>
 <!-- THIS-MONTH:END -->
 
 <p align="center">
